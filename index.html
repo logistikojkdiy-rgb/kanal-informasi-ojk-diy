@@ -3,573 +3,594 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kanal Penyebaran Informasi, Edukasi, dan Layanan Publik OJK DIY</title>
-<meta name="description" content="Laporan resmi Humas dan PPID OJK Daerah Istimewa Yogyakarta tahun 2026.">
-<meta name="theme-color" content="#0F2942">
+<title>Kanal Penyebaran Informasi dan Edukasi OJK DIY — Humas & PPID</title>
+<meta name="description" content="Laporan kinerja kanal penyebaran informasi, edukasi, dan layanan publik Otoritas Jasa Keuangan Daerah Istimewa Yogyakarta tahun 2026.">
+<meta name="theme-color" content="#F7FAFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0F172A; --ink2:#475569; --ink3:#64748B;
-  --bg:#F8FAFC; --white:#FFFFFF; --line:#E2E8F0;
-  --navy:#0B2239; --navy2:#14385C; --deep:#061423;
-  --red:#C8102E; --red-soft:#FEF2F2;
-  --blue:#0284C7; --blue-soft:#EFF6FF;
-  --green:#16A34A; --green-soft:#F0FDF4;
-  --yellow:#D99B08; --yellow-soft:#FEFCE8;
+  --bg:#F7FAFF;
+  --white:#FFFFFF;
+  --band:#EAF2FF;
+  --sky:#6EA5F7;
+  --ink:#0D111D;
+  --ink2:#4B5565;
+  --ink3:#7A8494;
+  --line:rgba(13,17,29,.12);
+  --border:#0D111D;
+  --red:#C8102E;
+  --gold:#F4C430;
   --font:"Poppins","Segoe UI",Arial,sans-serif;
   --ease:cubic-bezier(.22,.78,.22,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-snap-type:y proximity;scroll-behavior:smooth}
-body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:tabular-nums}
-h1,h2,h3,h4{font-family:var(--font);letter-spacing:-.02em;line-height:1.22}
+::selection{background:var(--ink);color:#fff}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:tabular-nums}
+h1,h2,h3,h4{font-family:var(--font);font-weight:600;color:var(--ink);letter-spacing:-.025em;line-height:1.18}
 a{color:inherit}
-:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
-/* ---------- Frame Slide ---------- */
-.slide{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:92px 0 68px;overflow:hidden}
-.slide.has-footer{padding-bottom:0;justify-content:space-between}
-.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 36px;position:relative;z-index:2}
-.clean{background:var(--bg);color:var(--ink)}
-.paper{background:var(--white);color:var(--ink);border-block:1px solid var(--line)}
-.hero-dark{background:radial-gradient(110% 90% at 80% 35%,var(--navy2) 0%,var(--navy) 55%,var(--deep) 100%);color:#fff}
+/* ---------- Progress Bar Halus ---------- */
+.prog{position:fixed;top:0;left:0;right:0;height:2.5px;z-index:70;background:transparent}
+.prog i{display:block;height:100%;width:0;background:var(--red);transition:width .08s linear}
 
-/* ---------- Header Kicker + Ikon SVG ---------- */
-.sec-head{margin-bottom:28px}
-.kicker-row{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border-radius:999px;background:var(--kbg,var(--blue-soft));color:var(--kc,var(--navy));font-size:12px;font-weight:700;letter-spacing:.03em;margin-bottom:12px}
-.kicker-row svg{width:16px;height:16px;flex:none}
-.hero-dark .kicker-row{background:rgba(255,255,255,.12);color:#FDE047}
-h2{font-size:clamp(25px,2.9vw,36px);font-weight:700;color:var(--navy);margin-bottom:8px}
-.hero-dark h2{color:#fff}
-.sub{font-size:15px;font-weight:400;color:var(--ink2);max-width:680px}
-.hero-dark .sub{color:#CBD5E1}
+/* ---------- Header Single-Row Minimalis (Referensi Logist) ---------- */
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(247,250,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{max-width:1180px;margin:0 auto;padding:0 32px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-link{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-link img{height:34px;display:block}
+nav.main-nav{display:flex;align-items:center;gap:30px}
+nav.main-nav a{font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;position:relative;padding:4px 0;transition:color .2s}
+nav.main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+nav.main-nav a:hover,nav.main-nav a.on{color:var(--ink)}
+nav.main-nav a:hover::after,nav.main-nav a.on::after{transform:scaleX(1)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:#fff;background:var(--ink);border:1.5px solid var(--ink);padding:9px 20px;border-radius:2px;text-decoration:none;box-shadow:3px 3px 0 rgba(13,17,29,.22);transition:transform .18s,box-shadow .18s}
+.nav-cta:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--red)}
+@media(max-width:960px){nav.main-nav{display:none}}
+@media(max-width:600px){.nav-wrap{padding:0 20px}.nav-cta{padding:8px 14px;font-size:12.5px}}
 
-/* ---------- Animasi Dua Arah (Fade In/Out + 3D) ---------- */
-.rv{opacity:0;transform:translate3d(0,34px,-40px) rotateX(6deg);transition:opacity .65s var(--ease),transform .8s var(--ease);transition-delay:0s;will-change:transform,opacity}
-.rv.l{transform:translate3d(-48px,0,-50px) rotateY(8deg)}
-.rv.r{transform:translate3d(48px,0,-50px) rotateY(-8deg)}
-.rv.z{transform:translate3d(0,0,-100px) scale(.94)}
+/* ---------- Container & Pita Section ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;position:relative;z-index:2}
+@media(max-width:600px){.wrap{padding:0 20px}}
+section.band{padding:96px 0;position:relative;overflow:hidden}
+section.band.white{background:var(--white)}
+section.band.ice{background:var(--bg)}
+section.band.tint{background:var(--band);border-block:1px solid var(--line)}
+
+/* ---------- Animasi Scroll Dua Arah (Fade In/Out + Kedalaman Halus) ---------- */
+.rv{opacity:0;transform:translate3d(0,32px,0);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:0s}
+.rv.l{transform:translate3d(-36px,0,0)}
+.rv.r{transform:translate3d(36px,0,0)}
 .in .rv{opacity:1;transform:none;transition-delay:var(--d,0s)}
 
-/* ---------- Navigasi ---------- */
-.bar{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;background:rgba(15,23,42,.08)}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--yellow),var(--green),var(--blue));transition:width .1s linear}
-header.top{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px 36px;pointer-events:none}
-header.top .lg{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;pointer-events:auto;box-shadow:0 6px 20px rgba(15,23,42,.08)}
-header.top .lg img{height:26px;display:block}
-header.top .top-right{display:flex;align-items:center;gap:8px;pointer-events:auto}
-header.top .tag{font-size:12px;font-weight:600;color:var(--navy);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border:1px solid var(--line);padding:7px 14px;border-radius:8px;box-shadow:0 4px 12px rgba(15,23,42,.06)}
-.count{font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:7px 12px;border-radius:8px;box-shadow:0 4px 12px rgba(15,23,42,.15)}
-.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:50;display:grid;gap:10px}
-.dots a{width:10px;height:10px;border-radius:50%;background:rgba(100,116,139,.35);border:1.5px solid rgba(255,255,255,.85);transition:all .25s var(--ease);display:block;box-shadow:0 1px 4px rgba(0,0,0,.15)}
-.dots a.on{background:var(--red);transform:scale(1.4);border-color:#fff}
-.hint{position:fixed;right:36px;bottom:18px;z-index:50;font-size:11.5px;font-weight:500;color:#fff;background:rgba(11,34,57,.88);padding:6px 14px;border-radius:8px;transition:opacity .35s,transform .35s;pointer-events:none}
-.hint.hide{opacity:0;transform:translateY(10px)}
-@media(max-width:860px){.dots,.hint{display:none}header.top{padding:10px 18px}header.top .tag{display:none}.wrap{padding:0 18px}.slide{padding:84px 0 56px}}
+/* ---------- Tombol Crisp Editorial (Referensi Logist) ---------- */
+.btn-crisp{display:inline-flex;align-items:center;gap:10px;background:var(--white);color:var(--ink);font-size:14px;font-weight:600;padding:12px 24px;border:1.5px solid var(--border);border-radius:2px;text-decoration:none;box-shadow:4px 4px 0 var(--border);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.btn-crisp:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--red)}
+.btn-crisp.solid{background:var(--ink);color:#fff;box-shadow:4px 4px 0 rgba(13,17,29,.25)}
+.btn-crisp.solid:hover{box-shadow:6px 6px 0 var(--red)}
+.btn-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;padding:10px 6px;border-bottom:1.5px solid transparent;transition:border-color .2s}
+.btn-link:hover{border-color:var(--ink)}
 
-/* ---------- Kartu 3D Clean ---------- */
-.persp{perspective:1300px}
-.tilt{transform-style:preserve-3d;transition:transform .25s var(--ease),box-shadow .25s}
-.tilt.rv{transition:opacity .65s var(--ease),transform .8s var(--ease),box-shadow .25s}
-.tilt>*{transform:translateZ(14px)}
-.card3d{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:0 2px 4px rgba(15,23,42,.03),0 18px 34px -18px rgba(15,23,42,.14)}
-.ic-box{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
-.ic-box svg{width:20px;height:20px}
+/* ---------- 1. HERO CENTERED + PANORAMA ISOMETRIK PARALLAX ---------- */
+.hero{background:var(--bg);padding:80px 0 0;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:700;max-width:860px;margin:0 auto 18px;line-height:1.12}
+.hero h1 span{color:var(--red)}
+.hero p.lead{font-size:16px;color:var(--ink2);max-width:620px;margin:0 auto 30px}
+.hero-actions{display:inline-flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.hero-scene{max-width:1120px;margin:0 auto;padding:0 20px;position:relative}
+.hero-svg{width:100%;height:auto;display:block;will-change:transform}
 
-/* ---------- SLIDE 1: Hero 3D Cincin + 4 KPI ---------- */
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-@media(max-width:920px){.hero-grid{grid-template-columns:1fr}.scene{height:320px!important}}
-.hero-dark h1{font-size:clamp(32px,4.2vw,52px);font-weight:800;line-height:1.15;color:#fff;margin-bottom:18px}
-.hero-dark h1 span{color:#FACC15}
-.hero-dark .lead{font-size:15.5px;color:#CBD5E1;max-width:540px;margin-bottom:28px;font-weight:400}
-.hero-chips{display:flex;flex-wrap:wrap;gap:10px}
-.hchip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:8px 14px;font-size:12.5px;font-weight:500;color:#E2E8F0}
-.hchip i{width:8px;height:8px;border-radius:50%}
+/* Strip Angka Kunci (Referensi "Over 17,000 Clients") */
+.strip{background:var(--white);border-bottom:1px solid var(--line);padding:34px 0}
+.strip-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+@media(max-width:800px){.strip-row{grid-template-columns:repeat(2,1fr)}}
+.strip-item b{display:block;font-size:clamp(26px,3vw,36px);font-weight:700;color:var(--ink);line-height:1.1}
+.strip-item b.acc{color:var(--red)}
+.strip-item span{display:block;font-size:13px;color:var(--ink2);margin-top:4px}
 
-.scene{perspective:1100px;height:440px;display:flex;align-items:center;justify-content:center;position:relative}
-.world{position:relative;width:320px;height:320px;transform-style:preserve-3d;transform:rotateX(var(--rx,62deg)) rotateZ(var(--rz,0deg));transition:transform .15s linear}
-.ring{position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);left:50%;top:50%;transform-style:preserve-3d}
-.ring.a{width:130px;height:130px;margin:-65px 0 0 -65px;border-color:rgba(255,255,255,.45);transform:translateZ(30px);animation:spin 9s linear infinite}
-.ring.b{width:215px;height:215px;margin:-107.5px 0 0 -107.5px;border-color:rgba(56,189,248,.45);transform:translateZ(0);animation:spin 15s linear infinite reverse}
-.ring.c{width:305px;height:305px;margin:-152.5px 0 0 -152.5px;border-color:rgba(250,204,21,.75);border-width:2px;transform:translateZ(-30px);animation:spin 22s linear infinite}
-.ring.d{width:400px;height:400px;margin:-200px 0 0 -200px;border-color:rgba(34,197,94,.35);transform:translateZ(-60px);animation:spin 30s linear infinite reverse}
-.ring::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;top:-5px;left:calc(50% - 5px)}
-@keyframes spin{to{rotate:360deg}}
-.orb{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;transform:translateZ(56px) rotateX(-62deg);background:radial-gradient(circle at 32% 30%,#FF7A8E,var(--red) 50%,#7F091A 100%);box-shadow:0 24px 48px rgba(200,16,46,.45)}
-.float{position:absolute;z-index:3;background:#fff;color:var(--navy);border-radius:12px;padding:12px 16px;box-shadow:0 18px 36px rgba(0,0,0,.28);animation:bob 6s ease-in-out infinite;border-left:4px solid var(--c,var(--red))}
-.float b{display:block;font-size:20px;font-weight:800;line-height:1.1}
-.float span{font-size:11.5px;font-weight:600;color:var(--ink2)}
-.float.p1{left:0;top:10%;--c:var(--red)}.float.p2{right:0;top:36%;--c:var(--yellow);animation-delay:-2s}.float.p3{left:6%;bottom:8%;--c:var(--green);animation-delay:-4s}
-@keyframes bob{50%{transform:translate3d(0,-12px,30px)}}
+/* ---------- Heading Section Clean (Tanpa Kicker Slop) ---------- */
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+.sec-top h2{font-size:clamp(28px,3.3vw,40px);max-width:660px}
+.sec-top p{font-size:14.5px;color:var(--ink2);max-width:420px}
+.sec-date{font-size:13px;font-weight:500;color:var(--ink3);white-space:nowrap;border-bottom:1px solid var(--line);padding-bottom:4px}
 
-/* ---------- SLIDE 2: Instagram @ojk_jogja (Clean 3D + Followers & 1.538 Konten) ---------- */
-.ig-top{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
-@media(max-width:780px){.ig-top{grid-template-columns:1fr}}
-.ig-spot{display:flex;align-items:center;justify-content:space-between;gap:20px;border-left:5px solid var(--c,var(--blue))}
-.ig-spot .lbl{font-size:12.5px;font-weight:700;text-transform:uppercase;color:var(--c,var(--blue));margin-bottom:4px}
-.ig-spot .big-num{font-size:clamp(38px,4.5vw,56px);font-weight:800;color:var(--navy);line-height:1.08}
-.ig-spot p{font-size:13.5px;color:var(--ink2);margin-top:6px}
-.ig-bottom{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:900px){.ig-bottom{grid-template-columns:1fr}}
-.ig-4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.ig-mini{padding:18px 20px;border-top:3px solid var(--c,var(--navy))}
-.ig-mini .mh{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
-.ig-mini b{display:block;font-size:24px;font-weight:800;color:var(--navy);line-height:1.15}
-.ig-mini span{font-size:12.5px;font-weight:500;color:var(--ink2)}
+/* ---------- 2. INSTAGRAM (@ojk_jogja) — CLEAN, BESAR DI FOLLOWERS & 1.538 KONTEN ---------- */
+.ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:28px}
+@media(max-width:800px){.ig-grid{grid-template-columns:1fr}}
+.box-crisp{background:var(--white);border:1.5px solid var(--border);border-radius:2px;padding:30px 32px;box-shadow:5px 5px 0 rgba(13,17,29,.08);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.box-crisp:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(13,17,29,.14)}
+.ig-big-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.ig-big-head span{font-size:13.5px;font-weight:600;color:var(--ink2)}
+.ig-big-val{font-size:clamp(42px,5vw,60px);font-weight:700;color:var(--ink);line-height:1.05;margin-bottom:8px}
+.ig-big-val.red{color:var(--red)}
+.ig-big-desc{font-size:14px;color:var(--ink2)}
 
-/* Grafik Batang 3D Naik-Turun Horizontal */
-.bar-card h3{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:8px}
-.hbar-list{display:grid;gap:12px}
-.hbar-item label{display:flex;justify-content:space-between;font-size:12.5px;font-weight:500;color:var(--ink2);margin-bottom:5px}
-.hbar-item label b{color:var(--navy);font-weight:700}
-.hbar-track{height:11px;background:#EEF2F6;border-radius:6px;overflow:hidden}
-.hbar-fill{height:100%;width:0;background:var(--c,var(--blue));border-radius:6px;transition:width 1.1s var(--ease)}
+.ig-sub{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+@media(max-width:900px){.ig-sub{grid-template-columns:1fr}}
+.ig-metrics{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--border);border-left:1.5px solid var(--border);background:var(--white)}
+.ig-cell{padding:22px 24px;border-right:1.5px solid var(--border);border-bottom:1.5px solid var(--border)}
+.ig-cell b{display:block;font-size:26px;font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:4px}
+.ig-cell span{font-size:13px;color:var(--ink2)}
+
+.bar-panel{background:var(--white);border:1.5px solid var(--border);border-radius:2px;padding:24px 28px}
+.bar-panel h3{font-size:15.5px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.hbar-list{display:grid;gap:14px}
+.hbar-item label{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-bottom:6px}
+.hbar-item label b{color:var(--ink);font-weight:600}
+.hbar-track{height:9px;background:var(--bg);border:1px solid var(--line)}
+.hbar-fill{height:100%;width:0;background:var(--c,var(--ink));transition:width 1.1s var(--ease)}
 .in .hbar-fill{width:var(--w)}
 
-/* ---------- SLIDE 3: Siaran Pers (Kolom 3D Isometric) ---------- */
-.press-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-@media(max-width:900px){.press-grid{grid-template-columns:1fr}}
-.sp-hero{display:flex;align-items:baseline;gap:16px;margin-bottom:12px}
-.sp-hero b{font-size:clamp(56px,6.5vw,84px);font-weight:800;color:var(--red);line-height:1}
-.sp-hero span{font-size:16px;font-weight:600;color:var(--navy)}
-.sp-badge{display:inline-flex;align-items:center;gap:10px;background:var(--green-soft);color:#15803D;border:1px solid #BBF7D0;border-radius:10px;padding:10px 16px;font-size:13.5px;font-weight:700;margin-bottom:20px}
-.chan{display:grid;gap:14px}
-.chan-item{display:flex;gap:14px;align-items:flex-start}
-.chan-item h3{font-size:15.5px;font-weight:700;color:var(--navy);margin-bottom:3px}
-.chan-item p{font-size:13.5px;color:var(--ink2)}
-.chan-item a{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:var(--blue);word-break:break-all;text-decoration:none;border-bottom:1px solid rgba(2,132,199,.35)}
+/* ---------- 3. SIARAN PERS (GRAFIK 3D ISOMETRIK + KANAL DISTRIBUSI) ---------- */
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.sp-grid{grid-template-columns:1fr}}
+.sp-num-row{display:flex;align-items:baseline;gap:18px;margin-bottom:12px}
+.sp-num-row b{font-size:clamp(60px,7vw,88px);font-weight:700;color:var(--red);line-height:1}
+.sp-num-row span{font-size:15.5px;color:var(--ink);font-weight:500}
+.sp-note{font-size:14.5px;color:var(--ink2);margin-bottom:28px;max-width:480px}
+.sp-list{border-top:1.5px solid var(--border)}
+.sp-row{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-bottom:1px solid var(--line)}
+.sp-row h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.sp-row p{font-size:13.5px;color:var(--ink2)}
+.sp-row a{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:500;color:var(--ink);word-break:break-all;text-decoration:none;border-bottom:1px solid var(--ink)}
 
-.chart3d-box{padding:26px 24px 20px}
-.chart3d-title{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.chart3d{perspective:1200px;height:310px;display:flex;align-items:flex-end;justify-content:center;gap:54px;padding-bottom:52px;position:relative;border-bottom:1.5px solid var(--line)}
-.col3d{position:relative;width:74px;height:0;transform-style:preserve-3d;transform:rotateX(-10deg) rotateY(-28deg);transition:height 1.1s var(--ease);transition-delay:0s}
+/* Grafik Kolom 3D Isometric Line-Art */
+.iso-box{background:var(--white);border:1.5px solid var(--border);border-radius:2px;padding:28px;box-shadow:6px 6px 0 rgba(13,17,29,.08)}
+.iso-box h3{font-size:15px;font-weight:600;margin-bottom:14px}
+.chart3d{perspective:1200px;height:310px;display:flex;align-items:flex-end;justify-content:center;gap:56px;padding-bottom:54px;border-bottom:1.5px solid var(--border)}
+.col3d{position:relative;width:72px;height:0;transform-style:preserve-3d;transform:rotateX(-10deg) rotateY(-28deg);transition:height 1.1s var(--ease);transition-delay:0s}
 .in .col3d{height:var(--h);transition-delay:var(--d,0s)}
-.col3d .f,.col3d .s,.col3d .t{position:absolute}
+.col3d .f,.col3d .s,.col3d .t{position:absolute;border:1px solid var(--border)}
 .col3d .f{inset:0;background:var(--c)}
-.col3d .s{left:100%;top:0;width:40px;height:100%;transform-origin:left;transform:rotateY(90deg);background:var(--c);filter:brightness(.72)}
-.col3d .t{left:0;bottom:100%;width:100%;height:40px;transform-origin:bottom;transform:rotateX(90deg);background:var(--c);filter:brightness(1.18)}
-.col3d .v{position:absolute;left:0;right:0;bottom:calc(100% + 48px);text-align:center;font-size:22px;font-weight:800;color:var(--navy);transform:rotateY(28deg);opacity:0;transition:opacity .4s .65s}
+.col3d .s{left:100%;top:0;width:36px;height:100%;transform-origin:left;transform:rotateY(90deg);background:var(--c);filter:brightness(.86)}
+.col3d .t{left:0;bottom:100%;width:100%;height:36px;transform-origin:bottom;transform:rotateX(90deg);background:var(--c);filter:brightness(1.08)}
+.col3d .v{position:absolute;left:0;right:0;bottom:calc(100% + 44px);text-align:center;font-size:22px;font-weight:700;color:var(--ink);transform:rotateY(28deg);opacity:0;transition:opacity .4s .65s}
 .in .col3d .v{opacity:1}
-.col3d .lb{position:absolute;left:-28px;right:-28px;top:calc(100% + 14px);text-align:center;font-size:12px;font-weight:500;color:var(--ink2);line-height:1.35;transform:rotateY(28deg)}
+.col3d .lb{position:absolute;left:-28px;right:-28px;top:calc(100% + 14px);text-align:center;font-size:12px;color:var(--ink2);line-height:1.35;transform:rotateY(28deg)}
 
-/* ---------- SLIDE 4: Konferensi Pers Triwulanan ---------- */
-.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
-@media(max-width:860px){.tl{grid-template-columns:1fr}}
-.q-card{border-top:5px solid var(--c,var(--blue));padding:28px 26px}
-.q-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
-.q-pill{font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--c,var(--navy))}
-.q-date{font-size:clamp(24px,2.5vw,32px);font-weight:800;color:var(--navy);line-height:1.15}
-.q-year{font-size:14px;font-weight:600;color:var(--ink3);margin-top:4px}
+/* ---------- 4. KONFERENSI PERS TRIWULANAN (TABEL GARIS RAPI) ---------- */
+.kp-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--border);border-left:1.5px solid var(--border);background:var(--white)}
+@media(max-width:780px){.kp-grid{grid-template-columns:1fr}}
+.kp-cell{padding:32px 28px;border-right:1.5px solid var(--border);border-bottom:1.5px solid var(--border);display:flex;flex-direction:column;justify-content:space-between;min-height:190px;transition:background .25s}
+.kp-cell:hover{background:var(--bg)}
+.kp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;font-size:13px;font-weight:600;color:var(--ink2)}
+.kp-date{font-size:clamp(24px,2.5vw,32px);font-weight:700;color:var(--ink);line-height:1.15}
+.kp-year{font-size:14px;color:var(--ink3);margin-top:4px}
 
-/* ---------- SLIDE 5: Edukasi Keuangan + Peta DIY Satelit + Penelitian ---------- */
-.edu-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:stretch}
+/* ---------- 5. EDUKASI (PETA DIY AKURAT) + FASILITASI PENELITIAN ---------- */
+.edu-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:start}
 @media(max-width:960px){.edu-grid{grid-template-columns:1fr}}
-.edu-col{display:grid;gap:16px}
-.edu-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:600px){.edu-stats{grid-template-columns:1fr}}
-.ekpi{padding:16px 18px;border-top:4px solid var(--c,var(--red))}
-.ekpi b{display:block;font-size:26px;font-weight:800;color:var(--navy);line-height:1.1;margin:8px 0 2px}
-.ekpi span{font-size:12.5px;font-weight:500;color:var(--ink2)}
-.edu-mid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:640px){.edu-mid{grid-template-columns:1fr}}
-.box-title{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:12px}
-.box-title svg{width:18px;height:18px;flex:none}
-.moda-list{display:grid;gap:10px}
-.moda-item label{display:flex;justify-content:space-between;font-size:12.5px;font-weight:500;margin-bottom:4px}
-.moda-item label b{color:var(--navy);font-weight:700}
-.moda-track{height:8px;background:#EEF2F6;border-radius:4px;overflow:hidden}
-.moda-fill{height:100%;width:0;background:var(--c,var(--blue));border-radius:4px;transition:width 1s var(--ease)}
+.edu-kpi-strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--border);border-left:1.5px solid var(--border);background:var(--white);margin-bottom:20px}
+@media(max-width:560px){.edu-kpi-strip{grid-template-columns:1fr}}
+.ek-cell{padding:18px 20px;border-right:1.5px solid var(--border);border-bottom:1.5px solid var(--border)}
+.ek-cell b{display:block;font-size:28px;font-weight:700;color:var(--ink);line-height:1.1}
+.ek-cell b.red{color:var(--red)}
+.ek-cell span{font-size:12.5px;color:var(--ink2)}
+
+.edu-split{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+@media(max-width:600px){.edu-split{grid-template-columns:1fr}}
+.edu-box{background:var(--white);border:1.5px solid var(--border);padding:20px 22px}
+.edu-box h3{font-size:14.5px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.moda-list{display:grid;gap:11px}
+.moda-item label{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-bottom:5px}
+.moda-item label b{color:var(--ink);font-weight:600}
+.moda-track{height:8px;background:var(--bg);border:1px solid var(--line)}
+.moda-fill{height:100%;width:0;background:var(--c,var(--ink));transition:width 1s var(--ease)}
 .in .moda-fill{width:var(--w)}
 .sas-list{list-style:none;display:grid;gap:7px}
-.sas-list li{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;padding:6px 10px;background:var(--bg);border-radius:8px}
-.sas-list li i{width:20px;height:20px;border-radius:5px;background:var(--navy);color:#fff;font-style:normal;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.sas-list li{font-size:13.5px;color:var(--ink);padding:5px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.sas-list li:last-child{border-bottom:none}
+.sas-list li span{font-size:12px;font-weight:700;color:var(--ink3);width:18px}
 
-.res-card{background:var(--navy);color:#fff;border-radius:14px;padding:20px 24px;border-left:5px solid var(--yellow);box-shadow:0 16px 32px -18px rgba(11,34,57,.45)}
-.res-card .box-title{color:#FDE047;margin-bottom:6px}
-.res-card p.rnote{font-size:12.5px;color:#CBD5E1;margin-bottom:12px}
-.res-table{width:100%;border-collapse:collapse;font-size:13px}
-.res-table tr{border-top:1px solid rgba(255,255,255,.14)}
-.res-table td{padding:8px 4px;font-weight:500}
-.res-table td:last-child{text-align:right;font-weight:700;color:#FDE047}
+.res-panel{background:var(--ink);color:#fff;border:1.5px solid var(--border);padding:22px 26px}
+.res-panel h3{font-size:15px;font-weight:600;color:#fff;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.res-panel p{font-size:13px;color:#B8C2D1;margin-bottom:12px}
+.res-tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.res-tbl tr{border-top:1px solid rgba(255,255,255,.15)}
+.res-tbl td{padding:9px 2px}
+.res-tbl td:last-child{text-align:right;font-weight:600;color:var(--gold)}
 
-/* Peta DIY Satelit 3D */
-.map-card{display:flex;flex-direction:column;justify-content:space-between}
-.diy-stage{perspective:950px;padding:8px 0}
-.diy-svg{width:100%;height:auto;display:block;transform:rotateX(8deg) rotateY(-3deg);filter:drop-shadow(0 16px 22px rgba(11,34,57,.16));transition:transform .45s var(--ease)}
-.map-card:hover .diy-svg{transform:rotateX(0) rotateY(0) scale(1.02)}
-.kab{transition:filter .25s;cursor:pointer}
-.kab:hover{filter:brightness(1.06)}
-.map-legend{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
-@media(max-width:520px){.map-legend{grid-template-columns:1fr 1fr}}
-.leg{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--ink)}
-.leg i{width:11px;height:11px;border-radius:3px;flex:none;border:1px solid rgba(0,0,0,.18)}
+/* Peta DIY Clean Isometric Technical */
+.map-frame{background:var(--white);border:1.5px solid var(--border);padding:26px;box-shadow:6px 6px 0 rgba(13,17,29,.08)}
+.map-frame h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.map-frame p{font-size:13px;color:var(--ink2);margin-bottom:14px}
+.diy-svg{width:100%;height:auto;display:block;will-change:transform}
+.kab{transition:filter .25s,transform .25s;cursor:pointer}
+.kab:hover{filter:brightness(.95)}
+.map-leg{display:flex;flex-wrap:wrap;gap:14px;padding-top:14px;margin-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink2)}
+.map-leg span{display:inline-flex;align-items:center;gap:7px}
+.map-leg i{width:11px;height:11px;border:1px solid var(--border);display:inline-block}
 
-/* ---------- SLIDE 6: OJK Checking (SLIK) & Pengaduan Walk-In ---------- */
-.slik-grid{display:grid;grid-template-columns:1.22fr .98fr;gap:22px;align-items:stretch}
+/* ---------- 6. OJK CHECKING (SLIK) & PENGADUAN WALK-IN (1 TAMPILAN DETAIL) ---------- */
+.slik-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:24px;align-items:stretch}
 @media(max-width:960px){.slik-grid{grid-template-columns:1fr}}
-.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:14px;margin-bottom:18px;border-bottom:1.5px solid var(--line)}
-.panel-head h3{font-size:16.5px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:8px}
-.panel-head p{font-size:12.5px;color:var(--ink2);margin-top:2px}
-.total-pill{text-align:right;background:var(--cbg,var(--red-soft));border:1px solid var(--cbd,#FECACA);border-radius:10px;padding:8px 14px;flex:none}
-.total-pill b{display:block;font-size:26px;font-weight:800;color:var(--cc,var(--red));line-height:1.05}
-.total-pill span{font-size:11px;font-weight:600;color:var(--ink2)}
+.slik-box{background:var(--white);border:1.5px solid var(--border);padding:26px 28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:5px 5px 0 rgba(13,17,29,.07)}
+.s-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;padding-bottom:16px;margin-bottom:20px;border-bottom:1.5px solid var(--border)}
+.s-head h3{font-size:16.5px;font-weight:600}
+.s-head p{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.s-tot{text-align:right}
+.s-tot b{display:block;font-size:30px;font-weight:700;line-height:1;color:var(--ink)}
+.s-tot b.red{color:var(--red)}
+.s-tot span{font-size:11.5px;color:var(--ink2)}
 
 /* Grafik Batang 3D 10 Bulan OJK Checking (Naik-Turun) */
-.mchart{height:250px;display:grid;grid-template-columns:repeat(10,1fr);gap:8px;align-items:end;padding:30px 4px 28px;border-bottom:1.5px solid var(--line);perspective:900px}
-.mbar-wrap{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
-.mbar{width:100%;max-width:32px;height:0;background:linear-gradient(180deg,#E11D48 0%,#9F1239 100%);border-radius:4px 4px 0 0;position:relative;box-shadow:5px 0 0 rgba(15,23,42,.12);transition:height 1s var(--ease);transition-delay:0s}
-.in .mbar{height:var(--h);transition-delay:var(--d,0s)}
-.mbar::before{content:"";position:absolute;top:-5px;left:0;right:0;height:5px;background:#FB7185;transform:skewX(-30deg);border-radius:2px 2px 0 0}
-.mbar .mv{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:10.5px;font-weight:700;color:var(--navy);white-space:nowrap;opacity:0;transition:opacity .35s .55s}
-.in .mbar .mv{opacity:1}
-.mbar-lbl{position:absolute;bottom:-24px;font-size:11px;font-weight:600;color:var(--ink2)}
-@media(max-width:600px){.mchart{gap:4px}.mbar .mv{font-size:9px}.mbar-lbl{font-size:9.5px}}
-.slik-foot{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);margin-top:14px;flex-wrap:wrap;gap:8px}
+.mchart{height:250px;display:grid;grid-template-columns:repeat(10,1fr);gap:8px;align-items:end;padding:30px 4px 28px;border-bottom:1.5px solid var(--border)}
+.mb-w{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+.mb{width:100%;max-width:30px;height:0;background:var(--c,var(--ink));border:1px solid var(--border);position:relative;box-shadow:4px 0 0 rgba(13,17,29,.12);transition:height 1s var(--ease);transition-delay:0s}
+.in .mb{height:var(--h);transition-delay:var(--d,0s)}
+.mb::before{content:"";position:absolute;top:-5px;left:-1px;right:-1px;height:5px;background:var(--ct,#D8E5F8);border:1px solid var(--border);transform:skewX(-35deg)}
+.mb .mv{position:absolute;top:-23px;left:50%;transform:translateX(-50%);font-size:10.5px;font-weight:600;color:var(--ink);white-space:nowrap;opacity:0;transition:opacity .35s .55s}
+.in .mb .mv{opacity:1}
+.mb-l{position:absolute;bottom:-24px;font-size:11px;font-weight:500;color:var(--ink2)}
+@media(max-width:600px){.mchart{gap:4px}.mb .mv{font-size:9px}.mb-l{font-size:9.5px}}
+.s-foot{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2);margin-top:14px;flex-wrap:wrap;gap:8px}
 
-.walk-list{display:grid;gap:11px}
-.w-item{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
-.w-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
-.w-head b{font-size:14.5px;font-weight:800;color:var(--c,var(--navy))}
-.w-track{height:8px;background:#E2E8F0;border-radius:4px;overflow:hidden}
-.w-fill{height:100%;width:0;background:var(--c,var(--blue));border-radius:4px;transition:width 1s var(--ease)}
+.w-list{display:grid;gap:14px}
+.w-row label{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink);margin-bottom:6px;gap:10px}
+.w-row label b{font-weight:700;color:var(--ink)}
+.w-track{height:10px;background:var(--bg);border:1px solid var(--border)}
+.w-fill{height:100%;width:0;background:var(--c,var(--ink));transition:width 1s var(--ease)}
 .in .w-fill{width:var(--w)}
 
-/* ---------- SLIDE 7: Bantuan Rutin Penyediaan Data Stakeholder ---------- */
-.stake-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-@media(max-width:760px){.stake-grid{grid-template-columns:1fr}}
-.stake-card{display:flex;gap:16px;align-items:flex-start;border-left:4px solid var(--c,var(--navy))}
-.stake-card h3{font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:4px}
-.stake-card p{font-size:13.5px;color:var(--ink2)}
+/* ---------- 7. DATA STAKEHOLDER & PUBLIKASI ---------- */
+.stake-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--border);border-left:1.5px solid var(--border);background:var(--white);margin-bottom:56px}
+@media(max-width:960px){.stake-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stake-grid{grid-template-columns:1fr}}
+.st-cell{padding:26px 24px;border-right:1.5px solid var(--border);border-bottom:1.5px solid var(--border);display:flex;flex-direction:column;justify-content:space-between;min-height:200px}
+.st-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.st-cell h3{font-size:16px;font-weight:600;margin-bottom:6px}
+.st-cell p{font-size:13.5px;color:var(--ink2)}
 
-/* ---------- SLIDE 8: Publikasi & Footer Profesional ---------- */
-.pub-wrap{padding-top:20px;padding-bottom:36px}
-.pub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.pub-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 @media(max-width:760px){.pub-grid{grid-template-columns:1fr}}
-.pub-card{border-top:5px solid var(--c,var(--blue));display:flex;flex-direction:column;justify-content:space-between}
-.pub-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-.pub-freq{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:4px 10px;border-radius:6px;background:var(--cbg,var(--blue-soft));color:var(--c,var(--blue))}
-.pub-card h3{font-size:21px;font-weight:700;color:var(--navy);margin-bottom:8px}
-.pub-card p{font-size:13.5px;color:var(--ink2);margin-bottom:20px}
-.pub-btn{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-size:14px;font-weight:600;color:#fff;background:var(--c,var(--navy));padding:13px 18px;border-radius:10px;transition:transform .2s,filter .2s}
-.pub-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.pub-box{background:var(--white);border:1.5px solid var(--border);padding:30px 32px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:5px 5px 0 rgba(13,17,29,.08)}
+.pub-freq{font-size:12px;font-weight:600;color:var(--red);margin-bottom:8px;display:block}
+.pub-box h3{font-size:22px;font-weight:600;margin-bottom:8px}
+.pub-box p{font-size:14px;color:var(--ink2);margin-bottom:24px}
 
-footer.ojk-footer{background:var(--navy);color:#CBD5E1;padding:38px 0 28px;border-top:4px solid var(--red)}
-.foot-grid{display:grid;grid-template-columns:1.25fr 1.05fr .85fr;gap:32px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.12)}
-@media(max-width:860px){.foot-grid{grid-template-columns:1fr;gap:20px}}
-.foot-lg{display:inline-block;background:#fff;border-radius:8px;padding:7px 14px;margin-bottom:12px}
-.foot-lg img{height:30px;display:block}
-.foot-brand h4{font-size:15.5px;font-weight:700;color:#fff;margin-bottom:4px}
-.foot-brand p{font-size:13px;color:#94A3B8}
-.foot-col h5{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#FACC15;margin-bottom:10px}
-.foot-col p,.foot-col li{font-size:13px;color:#E2E8F0;line-height:1.65;list-style:none}
-.foot-col a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
-.foot-col a:hover{color:#fff;border-color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:18px;font-size:12px;color:#94A3B8}
+/* ---------- 8. FOOTER PROFESIONAL (REFERENSI LOGIST: WHITE + 4 KOLOM) ---------- */
+footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);padding:56px 0 36px;color:var(--ink2)}
+.foot-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:32px;margin-bottom:36px;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:16px}
+.foot-top img{height:36px;display:block}
+.foot-soc{display:flex;gap:12px}
+.foot-soc a{width:38px;height:38px;border:1.5px solid var(--border);border-radius:2px;display:flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.foot-soc a:hover{background:var(--ink);color:#fff}
+.foot-cols{display:grid;grid-template-columns:1.4fr .9fr 1fr 1fr;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.foot-cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-cols{grid-template-columns:1fr}}
+.foot-cols h4{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:14px}
+.foot-cols p,.foot-cols li{font-size:13.5px;color:var(--ink2);line-height:1.7;list-style:none}
+.foot-cols li{margin-bottom:6px}
+.foot-cols a{text-decoration:none;transition:color .2s}
+.foot-cols a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.map-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:600;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+.foot-btm{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:var(--ink3)}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .rv,.hbar-fill,.col3d,.mbar,.w-fill,.moda-fill{transition:none!important}
+  .rv,.hbar-fill,.col3d,.mb,.w-fill,.moda-fill{transition:none!important}
   .rv{opacity:1;transform:none}
   .hbar-fill,.moda-fill,.w-fill{width:var(--w)}
-  .col3d,.mbar{height:var(--h)}
-  .col3d .v,.mbar .mv{opacity:1}
-  .ring,.float{animation:none!important}
+  .col3d,.mb{height:var(--h)}
+  .col3d .v,.mb .mv{opacity:1}
 }
 </style>
 </head>
 <body>
 
-<div class="bar" aria-hidden="true"><i id="prog"></i></div>
-<header class="top">
-  <div class="lg"><img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan"></div>
-  <div class="top-right">
-    <div class="tag">Humas dan PPID OJK DIY</div>
-    <div class="count" id="count" aria-live="polite">01 / 08</div>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+
+<!-- HEADER PROFESIONAL SINGLE-ROW -->
+<header class="site-head">
+  <div class="nav-wrap">
+    <a class="brand-link" href="#beranda">
+      <img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan">
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+      <a href="#instagram">Instagram</a>
+      <a href="#siaran-pers">Siaran Pers</a>
+      <a href="#konferensi">Konferensi Pers</a>
+      <a href="#edukasi">Edukasi &amp; Peta</a>
+      <a href="#slik">SLIK &amp; Walk-In</a>
+      <a href="#publikasi">Publikasi</a>
+    </nav>
+    <a class="nav-cta" href="#kontak">Humas &amp; PPID</a>
   </div>
 </header>
-<nav class="dots" id="dots" aria-label="Navigasi slide"></nav>
-<div class="hint" id="hint">Gulir atau tekan tombol panah ← →</div>
 
 <main>
-<!-- SLIDE 1: SAMPUL -->
-<section class="slide hero-dark in" id="s1" data-t="Sampul">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="kicker-row rv" style="--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        Paparan Humas dan PPID · 2026
-      </div>
-      <h1 class="rv" style="--d:.12s">Kanal Penyebaran Informasi dan Edukasi <span>OJK DIY</span></h1>
-      <p class="lead rv" style="--d:.22s">Laporan kinerja publikasi Instagram, siaran pers, konferensi pers triwulanan, edukasi keuangan dan fasilitasi penelitian, layanan OJK Checking serta pengaduan, penyediaan data, dan publikasi berkala.</p>
-      <div class="hero-chips rv" style="--d:.30s">
-        <span class="hchip"><i style="background:#C8102E"></i>Media Sosial &amp; Siaran Pers</span>
-        <span class="hchip"><i style="background:#16A34A"></i>Edukasi 5 Kab/Kota DIY</span>
-        <span class="hchip"><i style="background:#FACC15"></i>SLIK &amp; Layanan Konsumen</span>
-        <span class="hchip"><i style="background:#38BDF8"></i>Data Stakeholder</span>
-      </div>
+<!-- 1. HERO CLEAN + ILUSTRASI ISOMETRIK LINE-ART PARALLAX -->
+<section class="hero in" id="beranda">
+  <div class="wrap">
+    <h1 class="rv" style="--d:.05s">Kanal Penyebaran Informasi<br>dan Edukasi <span>OJK DIY</span></h1>
+    <p class="lead rv" style="--d:.15s">Laporan kinerja media sosial, siaran pers, konferensi pers triwulanan, edukasi wilayah DIY, layanan OJK Checking, pengaduan konsumen, serta publikasi data tahun 2026.</p>
+    <div class="hero-actions rv" style="--d:.24s">
+      <a class="btn-crisp" href="#instagram">Mulai Paparan</a>
+      <a class="btn-link" href="#publikasi">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+        Akses Publikasi Data
+      </a>
     </div>
+  </div>
 
-    <div class="scene rv z" style="--d:.2s">
-      <div class="world" id="world">
-        <div class="ring d"></div><div class="ring c"></div><div class="ring b"></div><div class="ring a"></div>
-        <div class="orb"></div>
-      </div>
-      <div class="float p1"><b>1.538</b><span>Konten Kegiatan &amp; Edukasi</span></div>
-      <div class="float p2"><b>21.840</b><span>Followers Instagram</span></div>
-      <div class="float p3"><b>14.596</b><span>Permintaan OJK Checking</span></div>
-    </div>
+  <!-- Ilustrasi Isometrik Line-Art Bespoke (Gaya Referensi Logist + Parallax) -->
+  <div class="hero-scene">
+    <svg class="hero-svg" viewBox="0 0 1120 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi isometrik kanal komunikasi, edukasi, dan layanan informasi OJK DIY">
+      <!-- Lantai grid isometrik halus -->
+      <g opacity=".22" stroke="#6EA5F7" stroke-width="1">
+        <path d="M80 290 L560 95 L1040 290"/>
+        <path d="M180 315 L560 150 L940 315"/>
+        <path d="M280 330 L560 205 L840 330"/>
+      </g>
+
+      <!-- Layer Parallax Kiri: Unit Edukasi & Papan Data Isometrik -->
+      <g data-px="-18">
+        <!-- Blok dasar -->
+        <polygon points="120,255 245,198 355,248 230,305" fill="#EAF2FF" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="120,255 230,305 230,320 120,270" fill="#DCE8FC" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="230,305 355,248 355,263 230,320" fill="#BBD4FA" stroke="#0D111D" stroke-width="1.5"/>
+        <!-- Papan Grafik Berdiri -->
+        <polygon points="165,230 260,186 260,114 165,158" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="260,114 272,119 272,191 260,186" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.5"/>
+        <!-- Batang grafik kecil di papan -->
+        <polygon points="184,205 196,199 196,174 184,180" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.2"/>
+        <polygon points="204,196 216,190 216,156 204,162" fill="#F4C430" stroke="#0D111D" stroke-width="1.2"/>
+        <polygon points="224,187 236,181 236,138 224,144" fill="#C8102E" stroke="#0D111D" stroke-width="1.2"/>
+        <!-- Paket dokumen kuning (aksen referensi) -->
+        <polygon points="278,242 308,228 334,240 304,254" fill="#F4C430" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="278,242 304,254 304,274 278,262" fill="#E2B01E" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="304,254 334,240 334,260 304,274" fill="#C99A14" stroke="#0D111D" stroke-width="1.3"/>
+      </g>
+
+      <!-- Layer Parallax Tengah: Gedung Kantor OJK DIY Isometrik -->
+      <g data-px="-30">
+        <polygon points="430,248 560,188 690,248 560,308" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.5"/>
+        <!-- Badan Gedung -->
+        <polygon points="462,232 560,278 560,136 462,90" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.6"/>
+        <polygon points="560,278 658,232 658,90 560,136" fill="#DCE8FC" stroke="#0D111D" stroke-width="1.6"/>
+        <!-- Atap -->
+        <polygon points="462,90 560,44 658,90 560,136" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.6"/>
+        <!-- Pita Merah Resmi OJK di Mahkota -->
+        <polygon points="462,90 560,136 560,148 462,102" fill="#C8102E" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="560,136 658,90 658,102 560,148" fill="#A50C25" stroke="#0D111D" stroke-width="1.3"/>
+        <!-- Jendela Kiri -->
+        <g fill="#EAF2FF" stroke="#0D111D" stroke-width="1.2">
+          <polygon points="480,124 504,135 504,154 480,143"/>
+          <polygon points="516,141 540,152 540,171 516,160"/>
+          <polygon points="480,162 504,173 504,192 480,181"/>
+          <polygon points="516,179 540,190 540,209 516,198"/>
+        </g>
+        <!-- Jendela Kanan -->
+        <g fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2">
+          <polygon points="580,152 604,141 604,160 580,171"/>
+          <polygon points="616,135 640,124 640,143 616,154"/>
+          <polygon points="580,190 604,179 604,198 580,209"/>
+          <polygon points="616,173 640,162 640,181 616,192"/>
+        </g>
+        <!-- Pintu Masuk -->
+        <polygon points="502,250 538,267 538,228 502,211" fill="#0D111D"/>
+        <!-- Panel Atap -->
+        <polygon points="530,82 560,68 590,82 560,96" fill="#0D111D"/>
+      </g>
+
+      <!-- Layer Parallax Kanan: Kanal Digital & Siaran Pers -->
+      <g data-px="-14">
+        <polygon points="770,248 890,192 1000,242 880,298" fill="#EAF2FF" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="770,248 880,298 880,313 770,263" fill="#DCE8FC" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="880,298 1000,242 1000,257 880,313" fill="#BBD4FA" stroke="#0D111D" stroke-width="1.5"/>
+        <!-- Layar Publikasi -->
+        <polygon points="815,212 910,256 910,176 815,132" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.5"/>
+        <polygon points="815,132 828,126 923,170 910,176" fill="#0D111D" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="910,176 923,170 923,250 910,256" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.3"/>
+        <!-- Garis isi dokumen -->
+        <line x1="832" y1="164" x2="892" y2="192" stroke="#C8102E" stroke-width="3"/>
+        <line x1="832" y1="182" x2="886" y2="207" stroke="#0D111D" stroke-width="1.5"/>
+        <line x1="832" y1="196" x2="878" y2="217" stroke="#4B5565" stroke-width="1.5"/>
+        <!-- Tumpukan arsip -->
+        <polygon points="932,248 958,236 980,246 954,258" fill="#F4C430" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="932,248 954,258 954,274 932,264" fill="#E2B01E" stroke="#0D111D" stroke-width="1.3"/>
+        <polygon points="954,258 980,246 980,262 954,274" fill="#C99A14" stroke="#0D111D" stroke-width="1.3"/>
+      </g>
+
+      <!-- Garis Koneksi Aliran Informasi -->
+      <path d="M355 248 Q405 232 455 232" stroke="#0D111D" stroke-width="1.4" stroke-dasharray="5 5"/>
+      <path d="M665 232 Q720 232 770 248" stroke="#0D111D" stroke-width="1.4" stroke-dasharray="5 5"/>
+    </svg>
   </div>
 </section>
 
-<!-- SLIDE 2: INSTAGRAM OJK DIY (TANPA DONUT, FOKUS FOLLOWERS & 1.538 KONTEN) -->
-<section class="slide clean" id="s2" data-t="Instagram">
+<!-- STRIP RINGKASAN ANGKA UTAMA -->
+<div class="strip in">
+  <div class="wrap strip-row">
+    <div class="strip-item"><b class="acc" data-n="21840">21.840</b><span>Followers Instagram @ojk_jogja</span></div>
+    <div class="strip-item"><b data-n="1538">1.538</b><span>Konten Kegiatan dan Edukasi</span></div>
+    <div class="strip-item"><b data-n="121">121</b><span>Kegiatan Edukasi (28.495 Peserta)</span></div>
+    <div class="strip-item"><b class="acc" data-n="14596">14.596</b><span>Permintaan OJK Checking (SLIK)</span></div>
+  </div>
+</div>
+
+<!-- 2. INSTAGRAM OJK DIY (@ojk_jogja) -->
+<section class="band ice" id="instagram">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker-row rv" style="--kbg:var(--red-soft);--kc:var(--red);--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-        Instagram OJK DIY (@ojk_jogja) · Hingga 28 November 2026
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Instagram OJK DIY (@ojk_jogja)</h2>
+        <p class="rv" style="--d:.06s">Kinerja akun media sosial resmi dengan sorotan jumlah pengikut dan produktivitas konten kegiatan serta edukasi.</p>
       </div>
-      <h2 class="rv" style="--d:.08s">Kinerja Media Sosial Instagram</h2>
-      <p class="sub rv" style="--d:.12s">Capaian pengikut, produksi konten kegiatan dan edukasi, tayangan, jangkauan akun, serta interaksi.</p>
+      <div class="sec-date rv" style="--d:.1s">Data hingga 28 November 2026</div>
     </div>
 
-    <div class="ig-top persp">
-      <div class="card3d tilt ig-spot rv l" style="--c:var(--blue);--d:.16s">
-        <div>
-          <div class="lbl">Jumlah Pengikut (Followers)</div>
-          <div class="big-num" data-n="21840">21.840</div>
-          <p><strong>Followers</strong> akun resmi Instagram @ojk_jogja.</p>
+    <div class="ig-grid">
+      <div class="box-crisp rv l" style="--d:.12s">
+        <div class="ig-big-head">
+          <span>Jumlah Pengikut (Followers)</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.7"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         </div>
-        <div class="ic-box" style="background:var(--blue-soft);color:var(--blue);width:54px;height:54px">
-          <svg style="width:28px;height:28px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
+        <div class="ig-big-val" data-n="21840">21.840</div>
+        <p class="ig-big-desc">Pengikut aktif pada akun Instagram resmi OJK DIY.</p>
       </div>
 
-      <div class="card3d tilt ig-spot rv r" style="--c:var(--red);--d:.22s">
-        <div>
-          <div class="lbl">Total Konten Dipublikasikan</div>
-          <div class="big-num" data-n="1538">1.538</div>
-          <p><strong>Konten kegiatan dan edukasi</strong> pada akun @ojk_jogja.</p>
+      <div class="box-crisp rv r" style="--d:.18s">
+        <div class="ig-big-head">
+          <span>Total Konten Kegiatan dan Edukasi</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
         </div>
-        <div class="ic-box" style="background:var(--red-soft);color:var(--red);width:54px;height:54px">
-          <svg style="width:28px;height:28px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
-        </div>
+        <div class="ig-big-val red" data-n="1538">1.538</div>
+        <p class="ig-big-desc">Konten kegiatan dan edukasi yang telah dipublikasikan.</p>
       </div>
     </div>
 
-    <div class="ig-bottom">
-      <div class="ig-4 persp">
-        <div class="card3d tilt ig-mini rv" style="--c:var(--navy);--d:.26s">
-          <div class="mh"><span>Total Views</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B2239" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <b data-n="147562">147.562</b>
-        </div>
-        <div class="card3d tilt ig-mini rv" style="--c:var(--green);--d:.32s">
-          <div class="mh"><span>Akun Dijangkau</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg></div>
-          <b data-n="15137">15.137</b>
-        </div>
-        <div class="card3d tilt ig-mini rv" style="--c:var(--yellow);--d:.38s">
-          <div class="mh"><span>Interaksi (Engagement)</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D99B08" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <b data-n="4385">4.385</b>
-        </div>
-        <div class="card3d tilt ig-mini rv" style="--c:var(--red);--d:.44s">
-          <div class="mh"><span>Views Top Post</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-          <b data-n="20501">20.501</b>
-        </div>
+    <div class="ig-sub">
+      <div class="ig-metrics rv l" style="--d:.22s">
+        <div class="ig-cell"><b data-n="147562">147.562</b><span>Total views tayangan</span></div>
+        <div class="ig-cell"><b data-n="15137">15.137</b><span>Akun yang dijangkau</span></div>
+        <div class="ig-cell"><b data-n="4385">4.385</b><span>Interaksi (engagement)</span></div>
+        <div class="ig-cell"><b data-n="20501">20.501</b><span>Views konten terbaik (top post)</span></div>
       </div>
 
-      <div class="card3d bar-card rv r" style="--d:.3s">
+      <div class="bar-panel rv r" style="--d:.26s">
         <h3>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          Ringkasan Capaian Metrik @ojk_jogja
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Perbandingan Capaian Metrik
         </h3>
         <div class="hbar-list">
           <div class="hbar-item"><label><span>Total Views</span><b>147.562</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:100%;--c:var(--red)"></div></div></div>
-          <div class="hbar-item"><label><span>Followers</span><b>21.840</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:72%;--c:var(--blue)"></div></div></div>
-          <div class="hbar-item"><label><span>Top Post Views</span><b>20.501</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:66%;--c:var(--yellow)"></div></div></div>
-          <div class="hbar-item"><label><span>Akun Dijangkau</span><b>15.137</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:49%;--c:var(--green)"></div></div></div>
-          <div class="hbar-item"><label><span>Interaksi (Engagement)</span><b>4.385</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:22%;--c:var(--navy)"></div></div></div>
+          <div class="hbar-item"><label><span>Followers</span><b>21.840</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:72%;--c:var(--ink)"></div></div></div>
+          <div class="hbar-item"><label><span>Top Post Views</span><b>20.501</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:66%;--c:var(--sky)"></div></div></div>
+          <div class="hbar-item"><label><span>Akun Dijangkau</span><b>15.137</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:49%;--c:#4B5565"></div></div></div>
+          <div class="hbar-item"><label><span>Interaksi</span><b>4.385</b></label><div class="hbar-track"><div class="hbar-fill" style="--w:22%;--c:var(--gold)"></div></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SLIDE 3: SIARAN PERS OJK DIY -->
-<section class="slide paper" id="s3" data-t="Siaran Pers">
-  <div class="wrap press-grid">
+<!-- 3. SIARAN PERS OJK DIY -->
+<section class="band white" id="siaran-pers">
+  <div class="wrap sp-grid">
     <div>
-      <div class="sec-head" style="margin-bottom:18px">
-        <div class="kicker-row rv" style="--kbg:var(--blue-soft);--kc:var(--blue);--d:.04s">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
-          Siaran Pers OJK DIY · Per 30 November 2026
-        </div>
-        <h2 class="rv" style="--d:.08s">Realisasi Siaran Pers Melampaui Target</h2>
-      </div>
-
-      <div class="sp-hero rv z" style="--d:.14s">
+      <h2 class="rv">Siaran Pers OJK DIY</h2>
+      <div class="sp-num-row rv" style="--d:.08s">
         <b data-n="31">31</b>
-        <span>Siaran Pers tercatat<br><small style="font-weight:400;color:var(--ink2)">Target awal: 2 siaran pers setiap bulan</small></span>
+        <span>Siaran Pers<br><small style="color:var(--ink2);font-weight:400">tercatat per 30 November 2026</small></span>
       </div>
+      <p class="sp-note rv" style="--d:.14s">Melampaui target awal 2 siaran pers setiap bulan (140,9% terhadap target Januari–November sebanyak 22 siaran pers).</p>
 
-      <div class="sp-badge rv" style="--d:.2s">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-        140,9% terhadap target Januari–November (22 siaran pers)
-      </div>
-
-      <div class="chan persp">
-        <div class="card3d tilt chan-item rv l" style="--d:.26s">
-          <div class="ic-box" style="background:var(--green-soft);color:var(--green)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-          </div>
+      <div class="sp-list">
+        <div class="sp-row rv l" style="--d:.2s">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.7" style="flex:none;margin-top:2px"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
           <div>
             <h3>WhatsApp Group (WAG)</h3>
-            <p>Siaran pers disebarkan secara langsung melalui grup WhatsApp media.</p>
+            <p>Disebarluaskan melalui grup WhatsApp media untuk kecepatan penyampaian informasi.</p>
           </div>
         </div>
-        <div class="card3d tilt chan-item rv l" style="--d:.34s">
-          <div class="ic-box" style="background:var(--blue-soft);color:var(--blue)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
+        <div class="sp-row rv l" style="--d:.28s">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.7" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <div>
-            <h3>Kanal Siaran Pers Daerah Website OJK</h3>
-            <p>Dipublikasikan pada laman resmi siaran pers daerah OJK.</p>
-            <a href="https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx" target="_blank" rel="noopener">https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx</a>
+            <h3>Kanal Siaran Pers Daerah — Website OJK</h3>
+            <p>Terarsip secara resmi dan dapat diakses publik pada laman OJK.</p>
+            <a href="https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx" target="_blank" rel="noopener">ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx ↗</a>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="card3d chart3d-box rv r" style="--d:.22s">
-      <div class="chart3d-title">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="3" width="3" height="14"/></svg>
-        Perbandingan Target dan Realisasi (Grafik 3D)
-      </div>
+    <div class="iso-box rv r" style="--d:.2s" data-px="-12">
+      <h3>Realisasi Dibanding Target Awal (2 / Bulan)</h3>
       <div class="chart3d" role="img" aria-label="Grafik 3D Siaran Pers: Target Jan-Nov 22, Target 1 Tahun 24, Realisasi 31">
-        <div class="col3d" style="--h:170px;--c:#64748B;--d:.2s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">22</div><div class="lb">Target<br>Jan–Nov</div></div>
-        <div class="col3d" style="--h:186px;--c:#0284C7;--d:.35s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">24</div><div class="lb">Target<br>1 Tahun</div></div>
+        <div class="col3d" style="--h:170px;--c:#EAF2FF;--d:.2s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">22</div><div class="lb">Target<br>Jan–Nov</div></div>
+        <div class="col3d" style="--h:186px;--c:#6EA5F7;--d:.35s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">24</div><div class="lb">Target<br>1 Tahun</div></div>
         <div class="col3d" style="--h:240px;--c:#C8102E;--d:.5s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v" style="color:var(--red)">31</div><div class="lb"><strong>Realisasi</strong><br>30 Nov</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SLIDE 4: KONFERENSI PERS PERKEMBANGAN SJK -->
-<section class="slide clean" id="s4" data-t="Konferensi Pers">
+<!-- 4. KONFERENSI PERS TRIWULANAN -->
+<section class="band tint" id="konferensi">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker-row rv" style="--kbg:var(--yellow-soft);--kc:#B45309;--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
-        Konferensi Pers · Tahun 2026
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Konferensi Pers Perkembangan Sektor Jasa Keuangan</h2>
+        <p class="rv" style="--d:.06s">Jadwal pelaksanaan konferensi pers per triwulan sepanjang tahun 2026.</p>
       </div>
-      <h2 class="rv" style="--d:.08s">Konferensi Pers Perkembangan Sektor Jasa Keuangan</h2>
-      <p class="sub rv" style="--d:.12s">Pelaksanaan konferensi pers perkembangan sektor jasa keuangan per triwulan tahun 2026.</p>
+      <div class="sec-date rv" style="--d:.1s">3 Triwulan · 2026</div>
     </div>
 
-    <div class="tl persp">
-      <div class="card3d tilt q-card rv l" style="--c:var(--blue);--d:.16s">
-        <div>
-          <div class="q-head">
-            <span class="q-pill" style="--bg:var(--blue-soft)">Triwulan I</span>
-            <div class="ic-box" style="background:var(--blue-soft);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-          </div>
-          <div class="q-date">11 Maret</div>
-          <div class="q-year">2026</div>
-        </div>
+    <div class="kp-grid rv" style="--d:.15s">
+      <div class="kp-cell">
+        <div class="kp-top"><span>Triwulan I</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div><div class="kp-date">11 Maret</div><div class="kp-year">2026</div></div>
       </div>
-
-      <div class="card3d tilt q-card rv z" style="--c:var(--green);--d:.28s">
-        <div>
-          <div class="q-head">
-            <span class="q-pill" style="--bg:var(--green-soft)">Triwulan II</span>
-            <div class="ic-box" style="background:var(--green-soft);color:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-          </div>
-          <div class="q-date">3 September</div>
-          <div class="q-year">2026</div>
-        </div>
+      <div class="kp-cell">
+        <div class="kp-top"><span>Triwulan II</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div><div class="kp-date">3 September</div><div class="kp-year">2026</div></div>
       </div>
-
-      <div class="card3d tilt q-card rv r" style="--c:var(--red);--d:.40s">
-        <div>
-          <div class="q-head">
-            <span class="q-pill" style="--bg:var(--red-soft)">Triwulan III</span>
-            <div class="ic-box" style="background:var(--red-soft);color:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-          </div>
-          <div class="q-date">20 November</div>
-          <div class="q-year">2026</div>
-        </div>
+      <div class="kp-cell">
+        <div class="kp-top"><span>Triwulan III</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div><div class="kp-date" style="color:var(--red)">20 November</div><div class="kp-year">2026</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SLIDE 5: EDUKASI (PETA DIY AKURAT) + FASILITASI PENELITIAN (1 TAMPILAN) -->
-<section class="slide paper" id="s5" data-t="Edukasi & Penelitian">
+<!-- 5. EDUKASI (PETA DIY AKURAT) + FASILITASI PENELITIAN (1 TAMPILAN) -->
+<section class="band white" id="edukasi">
   <div class="wrap">
-    <div class="sec-head" style="margin-bottom:20px">
-      <div class="kicker-row rv" style="--kbg:var(--green-soft);--kc:var(--green);--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        Edukasi dan Fasilitasi Penelitian · 1 Januari s.d. 31 Oktober 2026
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Edukasi Wilayah DIY dan Fasilitasi Penelitian</h2>
+        <p class="rv" style="--d:.06s">Sebaran kegiatan edukasi keuangan di lima kabupaten/kota Daerah Istimewa Yogyakarta beserta fasilitasi wawancara penelitian.</p>
       </div>
-      <h2 class="rv" style="--d:.08s">Edukasi Wilayah DIY dan Fasilitasi Penelitian</h2>
+      <div class="sec-date rv" style="--d:.1s">1 Januari s.d. 31 Oktober 2026</div>
     </div>
 
     <div class="edu-grid">
-      <div class="edu-col">
-        <div class="edu-stats persp">
-          <div class="card3d tilt ekpi rv" style="--c:var(--red);--d:.12s">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            <b data-n="121">121</b>
-            <span>Kegiatan Edukasi</span>
-          </div>
-          <div class="card3d tilt ekpi rv" style="--c:var(--blue);--d:.18s">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            <b data-n="28495">28.495</b>
-            <span>Peserta Edukasi</span>
-          </div>
-          <div class="card3d tilt ekpi rv" style="--c:var(--green);--d:.24s">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            <b data-n="5">5</b>
-            <span>Kabupaten / Kota</span>
-          </div>
+      <div>
+        <div class="edu-kpi-strip rv" style="--d:.12s">
+          <div class="ek-cell"><b class="red" data-n="121">121</b><span>Kegiatan Edukasi</span></div>
+          <div class="ek-cell"><b data-n="28495">28.495</b><span>Peserta Edukasi</span></div>
+          <div class="ek-cell"><b data-n="5">5</b><span>Kabupaten / Kota</span></div>
         </div>
 
-        <div class="edu-mid">
-          <div class="card3d rv l" style="--d:.24s">
-            <div class="box-title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        <div class="edu-split">
+          <div class="edu-box rv l" style="--d:.18s">
+            <h3>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
               Moda Pelaksanaan
-            </div>
+            </h3>
             <div class="moda-list">
-              <div class="moda-item"><label><span>Offline</span><b>106 Kegiatan</b></label><div class="moda-track"><div class="moda-fill" style="--w:87.6%;--c:var(--yellow)"></div></div></div>
+              <div class="moda-item"><label><span>Offline</span><b>106 Kegiatan</b></label><div class="moda-track"><div class="moda-fill" style="--w:87.6%;--c:var(--ink)"></div></div></div>
               <div class="moda-item"><label><span>Hybrid</span><b>9 Kegiatan</b></label><div class="moda-track"><div class="moda-fill" style="--w:18%;--c:var(--red)"></div></div></div>
-              <div class="moda-item"><label><span>Online</span><b>6 Kegiatan</b></label><div class="moda-track"><div class="moda-fill" style="--w:13%;--c:var(--green)"></div></div></div>
+              <div class="moda-item"><label><span>Online</span><b>6 Kegiatan</b></label><div class="moda-track"><div class="moda-fill" style="--w:12%;--c:var(--sky)"></div></div></div>
             </div>
           </div>
 
-          <div class="card3d rv z" style="--d:.30s">
-            <div class="box-title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <div class="edu-box rv" style="--d:.22s">
+            <h3>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
               Top 5 Sasaran Edukasi
-            </div>
+            </h3>
             <ul class="sas-list">
-              <li><i>1</i>Pelajar</li>
-              <li><i>2</i>Mahasiswa</li>
-              <li><i>3</i>Masyarakat Umum</li>
-              <li><i>4</i>Profesional</li>
-              <li><i>5</i>Pelaku UMKM</li>
+              <li><span>01</span>Pelajar</li>
+              <li><span>02</span>Mahasiswa</li>
+              <li><span>03</span>Masyarakat Umum</li>
+              <li><span>04</span>Profesional</li>
+              <li><span>05</span>Pelaku UMKM</li>
             </ul>
           </div>
         </div>
 
-        <div class="res-card rv" style="--d:.36s">
-          <div class="box-title">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#FDE047" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            Fasilitasi Penelitian yang Diterima OJK DIY (2026)
-          </div>
-          <p class="rnote">Tiga fasilitasi wawancara penelitian yang dilaksanakan selama tahun 2026:</p>
-          <table class="res-table" aria-label="Fasilitasi wawancara penelitian 2026">
+        <div class="res-panel rv" style="--d:.28s">
+          <h3>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F4C430" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Fasilitasi Penelitian OJK DIY (2026)
+          </h3>
+          <p>Tiga agenda fasilitasi wawancara penelitian yang diterima selama 2026:</p>
+          <table class="res-tbl" aria-label="Fasilitasi wawancara penelitian 2026">
             <tr><td>1. Fasilitasi Wawancara</td><td>29 Januari 2026</td></tr>
             <tr><td>2. Fasilitasi Wawancara</td><td>18 Februari 2026</td></tr>
             <tr><td>3. Fasilitasi Wawancara</td><td>12 Agustus 2026</td></tr>
@@ -577,319 +598,256 @@ footer.ojk-footer{background:var(--navy);color:#CBD5E1;padding:38px 0 28px;borde
         </div>
       </div>
 
-      <!-- Peta Wilayah DIY Berbasis Siluet Geografis Akurat (5 Kab/Kota) -->
-      <div class="card3d map-card rv r" style="--d:.26s">
-        <div>
-          <div class="box-title" style="margin-bottom:4px">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
-            Peta Wilayah Edukasi Daerah Istimewa Yogyakarta
-          </div>
-          <p style="font-size:12.5px;color:var(--ink2)">Bentuk administratif 5 Kabupaten/Kota se-DIY (Sleman, Kota Yogyakarta, Kulon Progo, Bantul, Gunungkidul).</p>
-        </div>
+      <!-- Peta Wilayah DIY Berbasis Siluet Geografis Akurat (Tone Clean Editorial) -->
+      <div class="map-frame rv r" style="--d:.22s" data-px="-14">
+        <h3>Peta Sebaran Wilayah Edukasi DIY</h3>
+        <p>Menjangkau seluruh 5 kabupaten dan kota di Daerah Istimewa Yogyakarta.</p>
+        <svg class="diy-svg" viewBox="0 0 600 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peta 5 kabupaten dan kota Daerah Istimewa Yogyakarta">
+          <!-- Ekstrusi 3D Solid Minimalis -->
+          <g transform="translate(6,8)" fill="#0D111D" opacity="0.14">
+            <path d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
+            <path d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
+            <path d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
+            <path d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
+            <path d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
+          </g>
 
-        <div class="diy-stage">
-          <svg class="diy-svg" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peta Daerah Istimewa Yogyakarta 5 Kabupaten dan Kota">
-            <defs>
-              <filter id="pinSh" x="-20%" y="-20%" width="140%" height="140%">
-                <feDropShadow dx="0" dy="2.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.24"/>
-              </filter>
-            </defs>
-            <!-- Lapisan Ekstrusi 3D Bawah Peta -->
-            <g transform="translate(6,10)" fill="#0B2239" opacity="0.16">
-              <path d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
-              <path d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
-              <path d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
-              <path d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
-              <path d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
-            </g>
+          <!-- Kulon Progo -->
+          <path class="kab" fill="#DCE8FC" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round"
+                d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
+          <!-- Sleman -->
+          <path class="kab" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round"
+                d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
+          <!-- Bantul -->
+          <path class="kab" fill="#F7FAFF" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round"
+                d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
+          <!-- Kota Yogyakarta (Pusat - Aksen Merah OJK) -->
+          <path class="kab" fill="#C8102E" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round"
+                d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
+          <!-- Gunungkidul -->
+          <path class="kab" fill="#EAF2FF" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round"
+                d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
 
-            <!-- Kulon Progo (Merah - Barat, berujung ke Menoreh & pantai selatan) -->
-            <path class="kab" fill="#D9162B" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"
-                  d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
+          <!-- Label Crisp Bordered -->
+          <g font-family="Poppins, sans-serif" font-size="11.5" font-weight="600">
+            <rect x="206" y="72" width="84" height="26" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <circle cx="219" cy="85" r="3.5" fill="#0D111D"/>
+            <text x="229" y="89" fill="#0D111D">Sleman</text>
 
-            <!-- Sleman (Biru - Utara Merapi) -->
-            <path class="kab" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"
-                  d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
+            <rect x="176" y="146" width="124" height="26" rx="2" fill="#0D111D"/>
+            <circle cx="189" cy="159" r="3.5" fill="#F4C430"/>
+            <text x="199" y="163" fill="#FFFFFF">Kota Yogyakarta</text>
 
-            <!-- Bantul (Kuning - Selatan Tengah) -->
-            <path class="kab" fill="#FACC15" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"
-                  d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
+            <rect x="54" y="182" width="108" height="26" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <circle cx="67" cy="195" r="3.5" fill="#0D111D"/>
+            <text x="77" y="199" fill="#0D111D">Kulon Progo</text>
 
-            <!-- Kota Yogyakarta (Putih - Tengah) -->
-            <path class="kab" fill="#FFFFFF" stroke="#0B2239" stroke-width="2.5" stroke-linejoin="round"
-                  d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
+            <rect x="176" y="232" width="80" height="26" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <circle cx="189" cy="245" r="3.5" fill="#0D111D"/>
+            <text x="199" y="249" fill="#0D111D">Bantul</text>
 
-            <!-- Gunungkidul (Hijau - Timur & Tenggara Luas) -->
-            <path class="kab" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"
-                  d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
-
-            <!-- Pin Lokasi & Label Bersih -->
-            <g filter="url(#pinSh)" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700">
-              <!-- Sleman -->
-              <rect x="206" y="72" width="84" height="26" rx="6" fill="#FFFFFF"/>
-              <circle cx="219" cy="85" r="4.5" fill="#C8102E"/>
-              <text x="229" y="89" fill="#0B2239">Sleman</text>
-
-              <!-- Kota Yogyakarta -->
-              <rect x="176" y="146" width="124" height="26" rx="6" fill="#0B2239"/>
-              <circle cx="189" cy="159" r="4.5" fill="#FACC15"/>
-              <text x="199" y="163" fill="#FFFFFF">Kota Yogyakarta</text>
-
-              <!-- Kulon Progo -->
-              <rect x="54" y="182" width="108" height="26" rx="6" fill="#FFFFFF"/>
-              <circle cx="67" cy="195" r="4.5" fill="#C8102E"/>
-              <text x="77" y="199" fill="#0B2239">Kulon Progo</text>
-
-              <!-- Bantul -->
-              <rect x="176" y="232" width="80" height="26" rx="6" fill="#FFFFFF"/>
-              <circle cx="189" cy="245" r="4.5" fill="#C8102E"/>
-              <text x="199" y="249" fill="#0B2239">Bantul</text>
-
-              <!-- Gunungkidul -->
-              <rect x="352" y="244" width="114" height="26" rx="6" fill="#FFFFFF"/>
-              <circle cx="365" cy="257" r="4.5" fill="#C8102E"/>
-              <text x="375" y="261" fill="#0B2239">Gunungkidul</text>
-            </g>
-          </svg>
-        </div>
-
-        <div class="map-legend">
-          <div class="leg"><i style="background:#0EA5E9"></i>Sleman</div>
-          <div class="leg"><i style="background:#FFFFFF"></i>Kota Yogyakarta</div>
-          <div class="leg"><i style="background:#D9162B"></i>Kulon Progo</div>
-          <div class="leg"><i style="background:#FACC15"></i>Bantul</div>
-          <div class="leg"><i style="background:#16A34A"></i>Gunungkidul</div>
+            <rect x="352" y="244" width="114" height="26" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <circle cx="365" cy="257" r="3.5" fill="#0D111D"/>
+            <text x="375" y="261" fill="#0D111D">Gunungkidul</text>
+          </g>
+        </svg>
+        <div class="map-leg">
+          <span><i style="background:#6EA5F7"></i>Sleman</span>
+          <span><i style="background:#C8102E"></i>Kota Yogyakarta</span>
+          <span><i style="background:#DCE8FC"></i>Kulon Progo</span>
+          <span><i style="background:#F7FAFF"></i>Bantul</span>
+          <span><i style="background:#EAF2FF"></i>Gunungkidul</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SLIDE 6: DATA SLIK (OJK CHECKING) & PENGADUAN WALK-IN (1 SLIDE RAPI & DETAIL) -->
-<section class="slide clean" id="s6" data-t="OJK Checking & Walk-In">
+<!-- 6. SLIK / OJK CHECKING & PENGADUAN WALK-IN (1 TAMPILAN DETAIL) -->
+<section class="band ice" id="slik">
   <div class="wrap">
-    <div class="sec-head" style="margin-bottom:22px">
-      <div class="kicker-row rv" style="--kbg:var(--red-soft);--kc:var(--red);--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Pelindungan Konsumen · 1 Januari s.d. 31 Oktober 2026
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Permintaan OJK Checking (SLIK) dan Pengaduan Walk-In</h2>
+        <p class="rv" style="--d:.06s">Volume bulanan layanan informasi perkreditan dan lima sektor pengaduan konsumen tatap muka tertinggi.</p>
       </div>
-      <h2 class="rv" style="--d:.08s">Layanan OJK Checking (SLIK) dan Pengaduan Walk-In</h2>
+      <div class="sec-date rv" style="--d:.1s">1 Januari s.d. 31 Oktober 2026</div>
     </div>
 
     <div class="slik-grid">
-      <div class="card3d rv l" style="--d:.16s">
-        <div class="panel-head">
+      <div class="slik-box rv l" style="--d:.14s">
+        <div class="s-head">
           <div>
-            <h3>
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              Data Permintaan OJK Checking
-            </h3>
-            <p>Jumlah permintaan bulanan Januari – Oktober 2026</p>
+            <h3>Data Permintaan OJK Checking</h3>
+            <p>Tren bulanan Januari – Oktober 2026</p>
           </div>
-          <div class="total-pill" style="--cbg:var(--red-soft);--cbd:#FECACA;--cc:var(--red)">
-            <b data-n="14596">14.596</b>
-            <span>Total Permintaan</span>
-          </div>
+          <div class="s-tot"><b class="red" data-n="14596">14.596</b><span>Total Permintaan</span></div>
         </div>
 
-        <div class="mchart" role="img" aria-label="Grafik 3D OJK Checking Jan sampai Okt 2026">
-          <div class="mbar-wrap"><div class="mbar" style="--h:99.6%;--d:.08s"><span class="mv">1.697</span></div><span class="mbar-lbl">Jan</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:78.7%;--d:.13s"><span class="mv">1.340</span></div><span class="mbar-lbl">Feb</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:71.2%;--d:.18s"><span class="mv">1.213</span></div><span class="mbar-lbl">Mar</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:88.5%;--d:.23s"><span class="mv">1.507</span></div><span class="mbar-lbl">Apr</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:72.5%;--d:.28s"><span class="mv">1.234</span></div><span class="mbar-lbl">Mei</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:83.6%;--d:.33s"><span class="mv">1.424</span></div><span class="mbar-lbl">Jun</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:90.3%;--d:.38s"><span class="mv">1.537</span></div><span class="mbar-lbl">Jul</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:83.4%;--d:.43s"><span class="mv">1.420</span></div><span class="mbar-lbl">Agu</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:100%;--d:.48s"><span class="mv">1.703</span></div><span class="mbar-lbl">Sep</span></div>
-          <div class="mbar-wrap"><div class="mbar" style="--h:89.3%;--d:.53s"><span class="mv">1.521</span></div><span class="mbar-lbl">Okt</span></div>
+        <div class="mchart" role="img" aria-label="Grafik batang 3D OJK Checking Jan sampai Okt 2026">
+          <div class="mb-w"><div class="mb" style="--h:99.6%;--c:#6EA5F7;--ct:#C9DFFC;--d:.06s"><span class="mv">1.697</span></div><span class="mb-l">Jan</span></div>
+          <div class="mb-w"><div class="mb" style="--h:78.7%;--c:#EAF2FF;--ct:#FFFFFF;--d:.11s"><span class="mv">1.340</span></div><span class="mb-l">Feb</span></div>
+          <div class="mb-w"><div class="mb" style="--h:71.2%;--c:#EAF2FF;--ct:#FFFFFF;--d:.16s"><span class="mv">1.213</span></div><span class="mb-l">Mar</span></div>
+          <div class="mb-w"><div class="mb" style="--h:88.5%;--c:#6EA5F7;--ct:#C9DFFC;--d:.21s"><span class="mv">1.507</span></div><span class="mb-l">Apr</span></div>
+          <div class="mb-w"><div class="mb" style="--h:72.5%;--c:#EAF2FF;--ct:#FFFFFF;--d:.26s"><span class="mv">1.234</span></div><span class="mb-l">Mei</span></div>
+          <div class="mb-w"><div class="mb" style="--h:83.6%;--c:#DCE8FC;--ct:#F7FAFF;--d:.31s"><span class="mv">1.424</span></div><span class="mb-l">Jun</span></div>
+          <div class="mb-w"><div class="mb" style="--h:90.3%;--c:#6EA5F7;--ct:#C9DFFC;--d:.36s"><span class="mv">1.537</span></div><span class="mb-l">Jul</span></div>
+          <div class="mb-w"><div class="mb" style="--h:83.4%;--c:#DCE8FC;--ct:#F7FAFF;--d:.41s"><span class="mv">1.420</span></div><span class="mb-l">Agu</span></div>
+          <div class="mb-w"><div class="mb" style="--h:100%;--c:#C8102E;--ct:#F16B7E;--d:.46s"><span class="mv" style="color:var(--red)">1.703</span></div><span class="mb-l"><strong>Sep</strong></span></div>
+          <div class="mb-w"><div class="mb" style="--h:89.3%;--c:#6EA5F7;--ct:#C9DFFC;--d:.51s"><span class="mv">1.521</span></div><span class="mb-l">Okt</span></div>
         </div>
 
-        <div class="slik-foot">
+        <div class="s-foot">
           <span>Tertinggi: <strong>September (1.703)</strong></span>
           <span>Terendah: <strong>Maret (1.213)</strong></span>
         </div>
       </div>
 
-      <div class="card3d rv r" style="--d:.22s">
-        <div class="panel-head">
+      <div class="slik-box rv r" style="--d:.2s">
+        <div class="s-head">
           <div>
-            <h3>
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2.2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
-              Top 5 Pengaduan Walk-In
-            </h3>
-            <p>Persentase sektor layanan pengaduan</p>
+            <h3>Top 5 Pengaduan Walk-In</h3>
+            <p>Komposisi layanan pengaduan langsung</p>
           </div>
-          <div class="total-pill" style="--cbg:var(--blue-soft);--cbd:#BFDBFE;--cc:var(--blue)">
-            <b data-n="3239">3.239</b>
-            <span>Total Pengaduan</span>
-          </div>
+          <div class="s-tot"><b data-n="3239">3.239</b><span>Total Pengaduan</span></div>
         </div>
 
-        <div class="walk-list">
-          <div class="w-item"><div class="w-head"><span>1. Fintech P2P Lending</span><b style="--c:var(--red)">29%</b></div><div class="w-track"><div class="w-fill" style="--w:100%;--c:var(--red)"></div></div></div>
-          <div class="w-item"><div class="w-head"><span>2. Perbankan</span><b style="--c:var(--yellow)">25%</b></div><div class="w-track"><div class="w-fill" style="--w:86%;--c:var(--yellow)"></div></div></div>
-          <div class="w-item"><div class="w-head"><span>3. Lain-lain (Koperasi, Payment Gateway, dll)</span><b style="--c:var(--green)">21%</b></div><div class="w-track"><div class="w-fill" style="--w:72%;--c:var(--green)"></div></div></div>
-          <div class="w-item"><div class="w-head"><span>4. Pembiayaan</span><b style="--c:var(--blue)">14%</b></div><div class="w-track"><div class="w-fill" style="--w:48%;--c:var(--blue)"></div></div></div>
-          <div class="w-item"><div class="w-head"><span>5. Pinjaman Online (Ilegal)</span><b style="--c:var(--navy)">7%</b></div><div class="w-track"><div class="w-fill" style="--w:24%;--c:var(--navy)"></div></div></div>
+        <div class="w-list">
+          <div class="w-row"><label><span>1. Fintech P2P Lending</span><b>29%</b></label><div class="w-track"><div class="w-fill" style="--w:100%;--c:var(--red)"></div></div></div>
+          <div class="w-row"><label><span>2. Perbankan</span><b>25%</b></label><div class="w-track"><div class="w-fill" style="--w:86%;--c:var(--ink)"></div></div></div>
+          <div class="w-row"><label><span>3. Lain-lain (Koperasi, Payment Gateway, dll)</span><b>21%</b></label><div class="w-track"><div class="w-fill" style="--w:72%;--c:var(--sky)"></div></div></div>
+          <div class="w-row"><label><span>4. Pembiayaan</span><b>14%</b></label><div class="w-track"><div class="w-fill" style="--w:48%;--c:#4B5565"></div></div></div>
+          <div class="w-row"><label><span>5. Pinjaman Online (Ilegal)</span><b>7%</b></label><div class="w-track"><div class="w-fill" style="--w:24%;--c:var(--gold)"></div></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SLIDE 7: BANTUAN RUTIN PENYEDIAAN DATA STAKEHOLDER -->
-<section class="slide paper" id="s7" data-t="Data Stakeholder">
+<!-- 7. BANTUAN DATA STAKEHOLDER & PUBLIKASI BERKALA -->
+<section class="band white" id="publikasi">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker-row rv" style="--kbg:var(--blue-soft);--kc:var(--navy);--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-        Layanan Data Rutin
-      </div>
-      <h2 class="rv" style="--d:.08s">Bantuan Rutin Penyediaan Data untuk Stakeholder</h2>
-      <p class="sub rv" style="--d:.12s">Empat kelompok penyediaan data rutin dari OJK DIY untuk pemangku kepentingan.</p>
-    </div>
-
-    <div class="stake-grid persp">
-      <div class="card3d tilt stake-card rv l" style="--c:var(--red);--d:.16s">
-        <div class="ic-box" style="background:var(--red-soft);color:var(--red)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
-        </div>
-        <div>
-          <h3>1. Bank Indonesia</h3>
-          <p>Jaringan Kantor Bank dan Pembiayaan serta Aset BPR dan BPRS.</p>
-        </div>
-      </div>
-
-      <div class="card3d tilt stake-card rv r" style="--c:var(--blue);--d:.24s">
-        <div class="ic-box" style="background:var(--blue-soft);color:var(--blue)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
-        </div>
-        <div>
-          <h3>2. BPS DIY</h3>
-          <p>Produk Domestik Regional Bruto (PDRB).</p>
-        </div>
-      </div>
-
-      <div class="card3d tilt stake-card rv l" style="--c:var(--green);--d:.32s">
-        <div class="ic-box" style="background:var(--green-soft);color:var(--green)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
-        </div>
-        <div>
-          <h3>3. Pemerintah Provinsi, Kota, dan Kabupaten</h3>
-          <p>Data penyaluran kredit dan data terkait lainnya.</p>
-        </div>
-      </div>
-
-      <div class="card3d tilt stake-card rv r" style="--c:var(--yellow);--d:.40s">
-        <div class="ic-box" style="background:var(--yellow-soft);color:var(--yellow)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-        </div>
-        <div>
-          <h3>4. Peringkat Individu Bank</h3>
-          <p>Penyediaan data peringkat individu bank.</p>
-        </div>
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Bantuan Rutin Data dan Publikasi Berkala</h2>
+        <p class="rv" style="--d:.06s">Penyediaan data rutin untuk pemangku kepentingan serta akses publikasi Leaflet dan Pointer perkembangan sektor jasa keuangan.</p>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- SLIDE 8: PUBLIKASI DATA + FOOTER PROFESIONAL -->
-<section class="slide clean has-footer" id="s8" data-t="Publikasi & Kontak">
-  <div class="wrap pub-wrap">
-    <div class="sec-head">
-      <div class="kicker-row rv" style="--kbg:var(--green-soft);--kc:var(--green);--d:.04s">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-        Publikasi Data Sektor Jasa Keuangan
+    <div class="stake-grid rv" style="--d:.12s">
+      <div class="st-cell">
+        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">01</span></div>
+        <div><h3>Bank Indonesia</h3><p>Jaringan Kantor Bank dan Pembiayaan serta Aset BPR/BPRS.</p></div>
       </div>
-      <h2 class="rv" style="--d:.08s">Akses Publikasi Leaflet dan Pointer OJK DIY</h2>
-      <p class="sub rv" style="--d:.12s">Publikasi data perkembangan sektor jasa keuangan yang dapat diakses secara terbuka.</p>
+      <div class="st-cell">
+        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">02</span></div>
+        <div><h3>BPS DIY</h3><p>Produk Domestik Regional Bruto (PDRB).</p></div>
+      </div>
+      <div class="st-cell">
+        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">03</span></div>
+        <div><h3>Pemprov, Kota &amp; Kabupaten</h3><p>Data penyaluran kredit dan data terkait lainnya.</p></div>
+      </div>
+      <div class="st-cell">
+        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">04</span></div>
+        <div><h3>Peringkat Individu Bank</h3><p>Penyediaan data peringkat individu bank.</p></div>
+      </div>
     </div>
 
-    <div class="pub-grid persp">
-      <div class="card3d tilt pub-card rv l" style="--c:var(--blue);--cbg:var(--blue-soft);--d:.18s">
+    <div class="pub-grid">
+      <div class="pub-box rv l" style="--d:.18s">
         <div>
-          <div class="pub-top">
-            <span class="pub-freq">Per Bulan</span>
-            <div class="ic-box" style="background:var(--blue-soft);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-          </div>
+          <span class="pub-freq">Terbit Per Bulan</span>
           <h3>Publikasi Leaflet</h3>
           <p>Publikasi Leaflet Perkembangan Sektor Jasa Keuangan per bulan.</p>
         </div>
-        <a class="pub-btn" href="http://bit.ly/leafletojkdiy" target="_blank" rel="noopener">
-          <span>http://bit.ly/leafletojkdiy</span><span aria-hidden="true">→</span>
-        </a>
+        <div><a class="btn-crisp" href="http://bit.ly/leafletojkdiy" target="_blank" rel="noopener">bit.ly/leafletojkdiy ↗</a></div>
       </div>
 
-      <div class="card3d tilt pub-card rv r" style="--c:var(--red);--cbg:var(--red-soft);--d:.26s">
+      <div class="pub-box rv r" style="--d:.24s">
         <div>
-          <div class="pub-top">
-            <span class="pub-freq">Per Tiga Bulan / Triwulan</span>
-            <div class="ic-box" style="background:var(--red-soft);color:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg></div>
-          </div>
+          <span class="pub-freq">Terbit Per Tiga Bulan / Triwulan</span>
           <h3>Publikasi Pointer</h3>
           <p>Publikasi Pointer Perkembangan Sektor Jasa Keuangan per tiga bulan (triwulan).</p>
         </div>
-        <a class="pub-btn" href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">
-          <span>http://bit.ly/asesmenkojkdiy</span><span aria-hidden="true">→</span>
-        </a>
+        <div><a class="btn-crisp solid" href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">bit.ly/asesmenkojkdiy ↗</a></div>
       </div>
     </div>
   </div>
-
-  <footer class="ojk-footer">
-    <div class="wrap">
-      <div class="foot-grid">
-        <div class="foot-brand">
-          <div class="foot-lg"><img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan"></div>
-          <h4>Otoritas Jasa Keuangan Daerah Istimewa Yogyakarta</h4>
-          <p>Humas dan Pejabat Pengelola Informasi dan Dokumentasi (PPID).</p>
-        </div>
-        <div class="foot-col">
-          <h5>Alamat &amp; Layanan Kantor</h5>
-          <p>Jl. Jend. Sudirman No. 22, Gowongan, Kec. Jetis,<br>Kota Yogyakarta, Daerah Istimewa Yogyakarta 55233</p>
-          <p style="margin-top:8px"><strong>Telepon:</strong> <a href="tel:02744605790">(0274) 4605790</a></p>
-          <p><strong>Jam Layanan:</strong> Senin 08.00–14.00</p>
-        </div>
-        <div class="foot-col">
-          <h5>Kanal Resmi</h5>
-          <ul>
-            <li><a href="https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx" target="_blank" rel="noopener">Siaran Pers Daerah OJK</a></li>
-            <li><a href="http://bit.ly/leafletojkdiy" target="_blank" rel="noopener">Leaflet SJK (Per Bulan)</a></li>
-            <li><a href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">Pointer SJK (Per Triwulan)</a></li>
-            <li><a href="https://www.instagram.com/ojk_jogja/" target="_blank" rel="noopener">Instagram @ojk_jogja</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="foot-bottom">
-        <span>© 2026 Humas dan PPID OJK Daerah Istimewa Yogyakarta.</span>
-        <span>Data: Instagram s.d. 28 Nov · Siaran Pers s.d. 30 Nov · Edukasi, SLIK &amp; Walk-In Jan–Okt 2026</span>
-      </div>
-    </div>
-  </footer>
 </section>
 </main>
+
+<!-- 8. FOOTER PROFESIONAL (GAYA REFERENSI LOGIST: WHITE, 4 KOLOM RAPI) -->
+<footer class="site-foot" id="kontak">
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan">
+      <div class="foot-soc">
+        <a href="https://www.instagram.com/ojk_jogja/" target="_blank" rel="noopener" aria-label="Instagram OJK DIY">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx" target="_blank" rel="noopener" aria-label="Website Resmi OJK">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="foot-cols">
+      <div>
+        <h4>Alamat Kantor</h4>
+        <p>Jl. Jend. Sudirman No. 22, Gowongan, Kec. Jetis, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55233</p>
+        <a class="map-btn" href="https://maps.google.com/?q=OJK+DIY+Jl+Jend+Sudirman+No+22+Yogyakarta" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          Lihat di Peta
+        </a>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#instagram">Instagram @ojk_jogja</a></li>
+          <li><a href="#siaran-pers">Siaran Pers</a></li>
+          <li><a href="#konferensi">Konferensi Pers</a></li>
+          <li><a href="#edukasi">Edukasi &amp; Penelitian</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Publikasi &amp; Layanan</h4>
+        <ul>
+          <li><a href="#slik">OJK Checking (SLIK)</a></li>
+          <li><a href="#slik">Pengaduan Walk-In</a></li>
+          <li><a href="http://bit.ly/leafletojkdiy" target="_blank" rel="noopener">Leaflet SJK (Per Bulan)</a></li>
+          <li><a href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">Pointer SJK (Per Triwulan)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak &amp; Layanan</h4>
+        <p><strong>Telepon:</strong> <a href="tel:02744605790">(0274) 4605790</a></p>
+        <p style="margin-top:6px"><strong>Jam Layanan:</strong><br>Senin 08.00–14.00</p>
+        <p style="margin-top:6px">Humas dan PPID OJK DIY</p>
+      </div>
+    </div>
+
+    <div class="foot-btm">
+      <span>© 2026 Humas dan PPID Otoritas Jasa Keuangan Daerah Istimewa Yogyakarta.</span>
+      <span>Data: Instagram s.d. 28 Nov · Siaran Pers s.d. 30 Nov · Edukasi, SLIK &amp; Walk-In Jan–Okt 2026</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fmt=new Intl.NumberFormat('id-ID');
-  var slides=[].slice.call(document.querySelectorAll('.slide'));
-  var dots=document.getElementById('dots'), count=document.getElementById('count'), prog=document.getElementById('prog'), hint=document.getElementById('hint');
-  var cur=0;
-
-  slides.forEach(function(s,i){
-    var a=document.createElement('a');
-    a.href='#'+s.id; a.title=s.dataset.t; a.setAttribute('aria-label','Slide '+(i+1)+': '+s.dataset.t);
-    dots.appendChild(a);
-  });
+  var prog=document.getElementById('prog');
+  var secs=[].slice.call(document.querySelectorAll('section.band, section.hero'));
+  var navLinks=[].slice.call(document.querySelectorAll('#mainNav a'));
 
   var timers=new WeakMap();
   function runCount(el){
     var target=+el.dataset.n, fin=fmt.format(target);
     cancel(el);
     if(reduce){el.textContent=fin;return;}
-    var t0=null, dur=1150;
+    var t0=null, dur=1100;
     function step(ts){
       if(!t0)t0=ts;
       var p=Math.min((ts-t0)/dur,1), e=1-Math.pow(1-p,3);
@@ -901,7 +859,7 @@ footer.ojk-footer{background:var(--navy);color:#CBD5E1;padding:38px 0 28px;borde
   }
   function cancel(el){var t=timers.get(el); if(t)cancelAnimationFrame(t);}
 
-  /* Dua arah: grafik & angka naik saat masuk slide, turun kembali ke 0 saat keluar */
+  /* Dua arah: animasi grafik & angka naik saat masuk, turun saat keluar */
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       var s=e.target;
@@ -913,58 +871,32 @@ footer.ojk-footer{background:var(--navy);color:#CBD5E1;padding:38px 0 28px;borde
         s.querySelectorAll('[data-n]').forEach(cancel);
       }
     });
-  },{threshold:.22});
-  slides.forEach(function(s){io.observe(s)});
+  },{threshold:.18});
+  secs.forEach(function(s){io.observe(s)});
+  document.querySelectorAll('.strip [data-n]').forEach(runCount);
 
-  var links=[].slice.call(dots.children);
+  /* Parallax halus pada elemen data-px + active nav + progress bar */
+  var pxEls=[].slice.call(document.querySelectorAll('[data-px]'));
   function onScroll(){
-    var mid=scrollY+innerHeight*.45, idx=0;
-    slides.forEach(function(s,i){ if(s.offsetTop<=mid) idx=i; });
-    if(idx!==cur||!links[idx].classList.contains('on')){
-      cur=idx;
-      links.forEach(function(a,i){a.classList.toggle('on',i===idx)});
-      count.textContent=('0'+(idx+1)).slice(-2)+' / 0'+slides.length;
-    }
-    if(hint) hint.classList.toggle('hide', idx>0);
     var h=document.documentElement.scrollHeight-innerHeight;
     prog.style.width=(h>0?scrollY/h*100:0)+'%';
-    var w=document.getElementById('world');
-    if(w&&!reduce){
-      var p=Math.min(scrollY/innerHeight,1.2);
-      w.style.setProperty('--rx',(62-p*28)+'deg');
-      w.style.setProperty('--rz',(p*60)+'deg');
+
+    var curId='';
+    var mid=scrollY+innerHeight*.4;
+    secs.forEach(function(s){ if(s.offsetTop<=mid) curId=s.id; });
+    navLinks.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+curId); });
+
+    if(!reduce){
+      pxEls.forEach(function(el){
+        var r=el.getBoundingClientRect();
+        var center=(r.top+r.height/2 - innerHeight/2)/innerHeight;
+        var speed=parseFloat(el.dataset.px)||0;
+        el.style.transform='translate3d(0,'+(center*speed).toFixed(1)+'px,0)';
+      });
     }
   }
-  addEventListener('scroll',onScroll,{passive:true}); onScroll();
-  slides[0].querySelectorAll('[data-n]').forEach(runCount);
-
-  addEventListener('keydown',function(e){
-    var k=e.key, d=0;
-    if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown')d=1;
-    else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp')d=-1;
-    else if(k==='Home'){d=-99}else if(k==='End'){d=99}
-    if(!d)return; e.preventDefault();
-    var i=Math.max(0,Math.min(slides.length-1,d===-99?0:d===99?slides.length-1:cur+d));
-    slides[i].scrollIntoView({behavior:reduce?'auto':'smooth'});
-  });
-
-  if(!reduce && matchMedia('(hover:hover)').matches){
-    document.querySelectorAll('.tilt').forEach(function(el){
-      var back;
-      el.addEventListener('pointermove',function(e){
-        if(!el.closest('.slide').classList.contains('in'))return;
-        clearTimeout(back);
-        var r=el.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-        el.style.transition='transform .12s linear'; el.style.transitionDelay='0s';
-        el.style.transform='perspective(900px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateZ(10px)';
-      });
-      el.addEventListener('pointerleave',function(){
-        el.style.transition='transform .55s cubic-bezier(.22,.78,.22,1)';
-        el.style.transform='';
-        back=setTimeout(function(){el.style.transition='';el.style.transitionDelay='';},600);
-      });
-    });
-  }
+  addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
 })();
 </script>
 </body>
