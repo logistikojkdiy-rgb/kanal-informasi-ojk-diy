@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanal Penyebaran Informasi dan Edukasi OJK DIY | Humas dan PPID</title>
+<meta name="description" content="Paparan Humas dan PPID OJK Daerah Istimewa Yogyakarta: kinerja kanal informasi dan edukasi 2026.">
+<meta name="theme-color" content="#0a1e33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@property --th{syntax:"<angle>";inherits:true;initial-value:0deg}
+:root{
+  --ink:#0e1620;--ink2:#46515e;--bg:#f4f6f9;--card:#fff;--line:rgba(14,22,32,.09);
+  --navy:#0a1e33;--navy2:#12304f;--deep:#06121f;--red:#c8102e;--red2:#e0213f;--gold:#b48a3e;--ice:#c3d3e6;
+  --font:"Poppins","Segoe UI",Calibri,Arial,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--deep);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* ---------- slide dasar ---------- */
+.slide{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;padding:108px 0 88px;overflow:hidden}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 36px;position:relative;z-index:2}
+.light{background:var(--bg);color:var(--ink)}
+.dark{background:var(--navy);color:#fff}
+.deep{background:linear-gradient(135deg,var(--deep),var(--navy2));color:#fff}
+.kicker{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.03em;margin-bottom:14px;color:#a80d26}
+.kicker::before{content:"";width:28px;height:2.5px;background:var(--red);border-radius:2px}
+.dark .kicker,.deep .kicker{color:#e8c98a}.dark .kicker::before,.deep .kicker::before{background:var(--gold)}
+h2{font-size:clamp(28px,3.4vw,42px);max-width:780px;margin-bottom:14px}
+.sub{font-size:16.5px;line-height:1.65;max-width:640px;margin-bottom:44px;color:var(--ink2)}
+.dark .sub,.deep .sub{color:#b4c6da}
+
+/* ---------- animasi masuk dan keluar (dua arah) ---------- */
+.rv{opacity:0;transform:translate3d(0,44px,-60px) rotateX(8deg);transition:opacity .75s var(--ease),transform .85s var(--ease);transition-delay:0s;will-change:transform,opacity}
+.rv.l{transform:translate3d(-64px,0,-80px) rotateY(12deg)}
+.rv.r{transform:translate3d(64px,0,-80px) rotateY(-12deg)}
+.rv.z{transform:translate3d(0,0,-160px) scale(.92)}
+.rv.f{transform:rotateY(-55deg) translate3d(0,28px,-60px);transform-origin:50% 100%}
+.in .rv{opacity:1;transform:none;transition-delay:var(--d,0s)}
+
+/* ---------- navigasi ---------- */
+.bar{position:fixed;left:0;top:0;height:3px;width:100%;z-index:50;background:rgba(255,255,255,.08)}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .12s linear}
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 36px;pointer-events:none}
+header.top .lg{background:#fff;border-radius:12px;padding:6px 14px;pointer-events:auto;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+header.top .lg img{height:28px;display:block}
+header.top .tag{font-size:12.5px;font-weight:600;color:#fff;background:rgba(10,30,51,.78);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);padding:8px 16px;border-radius:999px}
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:grid;gap:12px}
+.dots a{width:10px;height:10px;border-radius:50%;background:rgba(150,165,185,.55);border:1.5px solid rgba(255,255,255,.55);transition:all .3s var(--ease);display:block}
+.dots a.on{background:var(--red);transform:scale(1.45);border-color:#fff}
+.count{position:fixed;left:36px;bottom:22px;z-index:40;font-size:12.5px;font-weight:600;color:#fff;background:rgba(10,30,51,.78);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);padding:7px 15px;border-radius:999px}
+.hint{position:fixed;right:36px;bottom:22px;z-index:40;font-size:12px;font-weight:500;color:#fff;background:rgba(10,30,51,.78);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);padding:7px 15px;border-radius:999px}
+@media(max-width:760px){.dots,.hint{display:none}header.top{padding:14px 20px}header.top .tag{display:none}.count{left:20px}.wrap{padding:0 20px}.slide{padding:92px 0 72px}}
+
+/* ---------- 1 hero 3D ---------- */
+.hero{background:radial-gradient(120% 90% at 78% 40%,#17406a 0%,var(--navy) 55%,var(--deep) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:32px}.scene{height:340px!important}}
+.hero h1{font-size:clamp(34px,4.5vw,56px);line-height:1.14;margin-bottom:20px;font-weight:700}
+.hero h1 em{font-style:normal;color:#f2a3b0}
+.hero p.lead{font-size:17px;line-height:1.7;color:var(--ice);max-width:540px;margin-bottom:24px;font-weight:400}
+.badge{display:inline-flex;gap:10px;align-items:center;font-size:12.5px;font-weight:600;color:#e8c98a;border:1px solid rgba(232,201,138,.4);border-radius:999px;padding:8px 16px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.scene{perspective:1100px;height:480px;display:flex;align-items:center;justify-content:center;position:relative}
+.world{position:relative;width:340px;height:340px;transform-style:preserve-3d;transform:rotateX(var(--rx,62deg)) rotateZ(var(--rz,0deg));transition:transform .15s linear}
+.ring{position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);left:50%;top:50%;transform-style:preserve-3d}
+.ring.a{width:136px;height:136px;margin:-68px 0 0 -68px;border-color:rgba(255,255,255,.4);transform:translateZ(30px)}
+.ring.b{width:224px;height:224px;margin:-112px 0 0 -112px;transform:translateZ(0)}
+.ring.c{width:320px;height:320px;margin:-160px 0 0 -160px;border-color:rgba(180,138,62,.85);border-width:2px;transform:translateZ(-30px)}
+.ring.d{width:420px;height:420px;margin:-210px 0 0 -210px;transform:translateZ(-60px);border-color:rgba(255,255,255,.12)}
+.ring.e{width:530px;height:530px;margin:-265px 0 0 -265px;transform:translateZ(-90px);border-color:rgba(255,255,255,.07)}
+.ring::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:#fff;top:-5.5px;left:calc(50% - 5.5px);box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.ring.a{animation:spin 9s linear infinite}.ring.b{animation:spin 16s linear infinite reverse}.ring.c{animation:spin 24s linear infinite}.ring.d{animation:spin 36s linear infinite reverse}.ring.e::after{display:none}
+@keyframes spin{to{rotate:360deg}}
+.orb{position:absolute;left:50%;top:50%;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:50%;transform:translateZ(60px) rotateX(-62deg);background:radial-gradient(circle at 32% 30%,#ff7a8e,var(--red) 45%,#6c0617 100%);box-shadow:0 28px 56px rgba(200,16,46,.45)}
+.float{position:absolute;z-index:3;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px 20px;color:#fff;animation:bob 6s ease-in-out infinite;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.float b{display:block;font-size:24px;font-weight:700;line-height:1.15}
+.float span{font-size:12px;color:var(--ice);font-weight:500}
+.float.p1{left:0;top:12%}.float.p2{right:0;top:38%;animation-delay:-2s}.float.p3{left:8%;bottom:10%;animation-delay:-4s}
+@keyframes bob{50%{transform:translate3d(0,-14px,40px)}}
+@media(max-width:900px){.float.p1{left:0}.float.p3{left:4%}}
+
+/* ---------- kartu 3D tilt ---------- */
+.tilt{transform-style:preserve-3d;transition:transform .25s var(--ease),box-shadow .25s}
+.tilt.rv{transition:opacity .75s var(--ease),transform .85s var(--ease),box-shadow .25s}
+.tilt>*{transform:translateZ(20px)}
+.card3d{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px;box-shadow:0 2px 0 rgba(14,22,32,.04),0 22px 44px -22px rgba(10,30,51,.22)}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:28px;box-shadow:0 22px 44px -18px rgba(0,0,0,.45)}
+.persp{perspective:1400px}
+
+/* ---------- 2 ikhtisar ---------- */
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:980px){.four{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.four{grid-template-columns:1fr}}
+.stat .no{font-size:14px;font-weight:700;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;margin-bottom:24px}
+.stat .n{font-size:clamp(30px,3vw,40px);font-weight:700;color:var(--navy);line-height:1.1;letter-spacing:-.02em}
+.stat .l{font-size:15px;font-weight:600;margin:8px 0 12px;color:var(--ink)}
+.stat p{font-size:14px;line-height:1.6;color:var(--ink2)}
+
+/* ---------- 3 instagram ---------- */
+.ig{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.ig{grid-template-columns:1fr;gap:40px}}
+.huge{font-size:clamp(54px,7.2vw,92px);line-height:1.05;font-weight:700;letter-spacing:-.03em}
+.huge small{display:block;font-size:14px;color:#b4c6da;margin-top:10px;font-weight:500;letter-spacing:0}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
+.tiles b{font-size:26px;display:block;font-weight:700;line-height:1.2;margin-bottom:4px}
+.tiles span{font-size:13px;color:#a9bdd3}
+.tiles .glass{padding:20px 22px;border-radius:18px}
+.donut{position:relative;width:min(100%,380px);margin:0 auto}
+.donut svg{width:100%;display:block;transform:rotate(-90deg);filter:drop-shadow(0 24px 30px rgba(0,0,0,.45))}
+.donut .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.donut .c b{font-size:44px;font-weight:700;line-height:1.1}
+.donut .c span{font-size:13px;color:#b4c6da;max-width:155px;margin-top:6px;line-height:1.45}
+.arc{stroke-dasharray:0 100;transition:stroke-dasharray 1.6s var(--ease)}
+.in .arc{stroke-dasharray:28.97 71.03}
+
+/* ---------- 4 siaran pers: kolom 3D ---------- */
+.press{display:grid;grid-template-columns:1.08fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.press{grid-template-columns:1fr;gap:40px}}
+.chart3d{perspective:1300px;height:390px;display:flex;align-items:flex-end;justify-content:center;gap:52px;padding-bottom:36px;position:relative}
+.chart3d::after{content:"";position:absolute;left:4%;right:4%;bottom:12px;height:14px;border-radius:50%;background:rgba(14,22,32,.12);filter:blur(10px)}
+.col{position:relative;width:88px;height:0;transform-style:preserve-3d;transform:rotateX(-12deg) rotateY(-30deg);transition:height 1.3s var(--ease);transition-delay:0s}
+.in .col{height:var(--h);transition-delay:var(--d,0s)}
+.col .f,.col .s,.col .t{position:absolute}
+.col .f{inset:0;background:var(--c)}
+.col .s{left:100%;top:0;width:50px;height:100%;transform-origin:left;transform:rotateY(90deg);background:var(--c);filter:brightness(.68)}
+.col .t{left:0;bottom:100%;width:100%;height:50px;transform-origin:bottom;transform:rotateX(90deg);background:var(--c);filter:brightness(1.22)}
+.col .v{position:absolute;left:0;right:0;bottom:calc(100% + 62px);text-align:center;font-size:28px;font-weight:700;color:var(--navy);transform:rotateY(30deg);opacity:0;transition:opacity .6s .9s}
+.in .col .v{opacity:1}
+.col .lb{position:absolute;left:-28px;right:-28px;top:calc(100% + 18px);text-align:center;font-size:12.5px;color:var(--ink2);line-height:1.35;transform:rotateY(30deg)}
+.n31{font-size:clamp(76px,9.5vw,116px);line-height:.95;color:var(--red);font-weight:700;letter-spacing:-.03em}
+.pct{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:18px 0 28px;background:var(--red);color:#fff;border-radius:16px;padding:14px 22px;font-size:28px;font-weight:700;box-shadow:0 18px 36px -12px rgba(200,16,46,.5)}
+.pct small{font-size:13px;font-weight:500;opacity:.92}
+.chan{display:grid;gap:16px}
+.chan .card3d{padding:22px 26px}
+.chan h3{font-size:18px;margin-bottom:6px;font-weight:600}
+.chan p{font-size:14px;color:var(--ink2);line-height:1.55}
+.chan a{display:block;margin-top:10px;font-size:12.5px;color:var(--navy2);word-break:break-all;font-weight:500}
+
+/* ---------- 5 konferensi ---------- */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;position:relative}
+@media(max-width:860px){.tl{grid-template-columns:1fr}}
+.q{text-align:center;padding:40px 28px}
+.q .no{width:80px;height:80px;border-radius:50%;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;box-shadow:0 18px 30px -10px rgba(0,0,0,.5),inset 0 -6px 12px rgba(0,0,0,.25),inset 0 6px 10px rgba(255,255,255,.25)}
+.q:nth-child(1) .no{background:#1c4a77}.q:nth-child(2) .no{background:var(--gold)}.q:nth-child(3) .no{background:var(--red)}
+.q .d{font-size:clamp(24px,2.6vw,34px);font-weight:700;line-height:1.15}
+.q .y{color:#a9bdd3;margin-top:6px;font-size:15px}
+.q .l{display:inline-block;margin-top:20px;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 18px;color:var(--ice)}
+
+/* ---------- 6 data: orbit 3D ---------- */
+.dat{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+@media(max-width:900px){.dat{grid-template-columns:1fr;gap:36px}}
+.orbitwrap{perspective:1000px;height:420px;display:flex;align-items:center;justify-content:center}
+.orbit{--th:0deg;position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-18deg);animation:o 28s linear infinite}
+@keyframes o{to{--th:360deg}}
+.hub{position:absolute;left:-68px;top:-68px;width:136px;height:136px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ff7a8e,var(--red) 45%,#6c0617 100%);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:17px;line-height:1.25;box-shadow:0 30px 50px rgba(200,16,46,.4);transform:rotateX(18deg)}
+.node{position:absolute;left:-28px;top:-28px;width:56px;height:56px;border-radius:50%;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:21px;box-shadow:0 18px 30px rgba(0,0,0,.45);
+  transform:rotateY(calc(var(--a) + var(--th))) translateZ(185px) rotateY(calc(-1 * (var(--a) + var(--th)))) rotateX(18deg)}
+.list{display:grid;gap:16px}
+.item{display:flex;gap:20px;align-items:flex-start;padding:22px 26px}
+.item .i{flex:none;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+.item h3{font-size:18.5px;margin-bottom:4px;font-weight:600}
+.item p{font-size:14px;color:#b4c6da;line-height:1.55}
+
+/* ---------- 7 publikasi ---------- */
+.pub{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-bottom:52px}
+@media(max-width:760px){.pub{grid-template-columns:1fr}}
+.pub .glass{padding:32px}
+.pub h3{font-size:28px;margin-bottom:10px;font-weight:700}
+.pub p{color:var(--ice);margin-bottom:26px;font-size:15px}
+.btn{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;font-weight:600;font-size:15px;padding:16px 22px;border-radius:14px;color:#fff;background:var(--gold);box-shadow:0 14px 28px -10px rgba(0,0,0,.5);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn.r{background:var(--red)}
+.thanks{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.thanks .lg{background:#fff;border-radius:16px;padding:10px 18px}
+.thanks .lg img{height:44px;display:block}
+.thanks h2{margin:0;font-size:clamp(28px,3.6vw,44px)}
+.thanks p{color:var(--ice);font-size:15px;margin-top:4px}
+.bgrings{position:absolute;right:-160px;bottom:-200px;width:620px;height:620px;pointer-events:none;z-index:1}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv,.col,.arc{transition:none!important}
+  .rv{opacity:1;transform:none}.col{height:var(--h)}.arc{stroke-dasharray:28.97 71.03}.col .v{opacity:1;transition:none}
+  .ring,.float,.orbit{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="bar" aria-hidden="true"><i id="prog"></i></div>
+<header class="top">
+  <div class="lg"><img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan"></div>
+  <div class="tag">Humas dan PPID OJK DIY</div>
+</header>
+<nav class="dots" id="dots" aria-label="Navigasi slide"></nav>
+<div class="count" id="count" aria-live="polite">01 / 07</div>
+<div class="hint">Gulir atau tekan ← → untuk berpindah slide</div>
+
+<main>
+<!-- 1 -->
+<section class="slide hero in" id="s1" data-t="Sampul">
+  <div class="wrap">
+    <div>
+      <div class="badge rv" style="--d:.05s"><i></i>Paparan Humas dan PPID · Data per 30 November 2026</div>
+      <h1 class="rv" style="--d:.15s;margin-top:22px">Kanal penyebaran informasi dan edukasi <em>OJK DIY</em></h1>
+      <p class="lead rv" style="--d:.28s">Instagram, siaran pers, konferensi pers triwulanan, penyediaan data stakeholder, dan publikasi bulanan sektor jasa keuangan Daerah Istimewa Yogyakarta.</p>
+    </div>
+    <div class="scene rv z" style="--d:.2s">
+      <div class="world" id="world">
+        <div class="ring e"></div><div class="ring d"></div><div class="ring c"></div><div class="ring b"></div><div class="ring a"></div>
+        <div class="orb"></div>
+      </div>
+      <div class="float p1"><b>147.562</b><span>views Instagram</span></div>
+      <div class="float p2"><b>31</b><span>siaran pers</span></div>
+      <div class="float p3"><b>3</b><span>konferensi pers</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide light" id="s2" data-t="Ikhtisar">
+  <div class="wrap">
+    <div class="kicker rv">Ikhtisar</div>
+    <h2 class="rv" style="--d:.08s">Empat kanal, satu tujuan: publik terinformasi</h2>
+    <p class="sub rv" style="--d:.14s">Ringkasan capaian seluruh kanal informasi dan edukasi OJK DIY sepanjang 2026.</p>
+    <div class="four persp">
+      <div class="card3d tilt stat rv l" style="--d:.1s"><div><div class="no" style="background:var(--red)">1</div><div class="n" data-n="147562">147.562</div><div class="l">views Instagram</div><p>Menjangkau 15.137 akun, 4.385 interaksi, 21.840 pengikut.</p></div></div>
+      <div class="card3d tilt stat rv z" style="--d:.22s"><div><div class="no" style="background:var(--navy)">2</div><div class="n" data-n="31">31</div><div class="l">siaran pers</div><p>Target awal 2 siaran pers setiap bulan, per 30 November.</p></div></div>
+      <div class="card3d tilt stat rv z" style="--d:.34s"><div><div class="no" style="background:var(--gold)">3</div><div class="n" data-n="3">3</div><div class="l">konferensi pers</div><p>Triwulan I, II, dan III sepanjang 2026.</p></div></div>
+      <div class="card3d tilt stat rv r" style="--d:.46s"><div><div class="no" style="background:var(--navy2)">4</div><div class="n">4 + 2</div><div class="l">data dan publikasi</div><p>4 kelompok penerima data, 2 publikasi bulanan.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide dark" id="s3" data-t="Instagram">
+  <div class="wrap ig">
+    <div>
+      <div class="kicker rv">Media sosial resmi</div>
+      <h2 class="rv" style="--d:.08s">Instagram @ojk_jogja menjangkau 15.137 akun</h2>
+      <div class="huge rv l" style="--d:.16s"><span data-n="147562">147.562</span><small>total views hingga 28 November 2026</small></div>
+      <div class="tiles persp">
+        <div class="glass tilt rv" style="--d:.24s"><div><b data-n="15137">15.137</b><span>akun dijangkau</span></div></div>
+        <div class="glass tilt rv" style="--d:.32s"><div><b data-n="4385">4.385</b><span>interaksi (engagement)</span></div></div>
+        <div class="glass tilt rv" style="--d:.40s"><div><b data-n="21840">21.840</b><span>pengikut (followers)</span></div></div>
+        <div class="glass tilt rv" style="--d:.48s"><div><b data-n="20501">20.501</b><span>views pada top post</span></div></div>
+      </div>
+    </div>
+    <div class="rv r persp" style="--d:.2s">
+      <div class="donut tilt" role="img" aria-label="Interaksi 4.385 dari 15.137 akun dijangkau, 28,97 persen">
+        <svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="15.915" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3.6"/><circle class="arc" cx="21" cy="21" r="15.915" fill="none" stroke="#e0213f" stroke-width="3.6" stroke-linecap="round"/></svg>
+        <div class="c"><b>28,97%</b><span>interaksi dari akun yang dijangkau</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide light" id="s4" data-t="Siaran pers">
+  <div class="wrap press">
+    <div>
+      <div class="kicker rv">Siaran pers OJK DIY</div>
+      <h2 class="rv" style="--d:.08s">Siaran pers melampaui target dua per bulan</h2>
+      <div class="n31 rv z" style="--d:.15s"><span data-n="31">31</span></div>
+      <div class="rv" style="--d:.22s"><div class="pct"><span data-n="141" data-d="1" data-s="140,9">140,9</span>%<small>dari target Januari sampai November (22)</small></div></div>
+      <div class="chan">
+        <div class="card3d tilt rv l" style="--d:.28s"><div><h3>WhatsApp Group</h3><p>Siaran pers disebarkan melalui WAG kepada rekan media.</p></div></div>
+        <div class="card3d tilt rv l" style="--d:.36s"><div><h3>Kanal siaran pers daerah di website OJK</h3><p>Arsip siaran pers daerah dapat diakses publik.</p><a href="https://www.ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah/Default.aspx" target="_blank" rel="noopener">ojk.go.id/id/Publikasi/OJK-Daerah/Siaran-Pers-Daerah</a></div></div>
+      </div>
+    </div>
+    <div class="chart3d rv r" style="--d:.2s" role="img" aria-label="Diagram batang 3D: target sampai November 22, target satu tahun 24, realisasi 31">
+      <div class="col" style="--h:200px;--c:#8798ab;--d:.3s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">22</div><div class="lb">Target Januari<br>sampai November</div></div>
+      <div class="col" style="--h:220px;--c:#4f6178;--d:.5s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v">24</div><div class="lb">Target<br>satu tahun</div></div>
+      <div class="col" style="--h:285px;--c:#c8102e;--d:.7s"><div class="f"></div><div class="s"></div><div class="t"></div><div class="v" style="color:var(--red)">31</div><div class="lb"><b>Realisasi</b><br>per 30 November</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide deep" id="s5" data-t="Konferensi pers">
+  <div class="wrap">
+    <div class="kicker rv">Konferensi pers</div>
+    <h2 class="rv" style="--d:.08s">Tiga konferensi pers perkembangan sektor jasa keuangan</h2>
+    <p class="sub rv" style="--d:.14s">Dilaksanakan setiap triwulan sepanjang 2026.</p>
+    <div class="tl persp">
+      <div class="glass tilt q rv f" style="--d:.15s"><div><div class="no">I</div><div class="d">11 Maret</div><div class="y">2026</div><span class="l">Triwulan I</span></div></div>
+      <div class="glass tilt q rv f" style="--d:.35s"><div><div class="no">II</div><div class="d">3 September</div><div class="y">2026</div><span class="l">Triwulan II</span></div></div>
+      <div class="glass tilt q rv f" style="--d:.55s"><div><div class="no">III</div><div class="d">20 November</div><div class="y">2026</div><span class="l">Triwulan III</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide dark" id="s6" data-t="Data stakeholder">
+  <div class="wrap">
+    <div class="kicker rv">Layanan data</div>
+    <h2 class="rv" style="--d:.08s">Bantuan rutin penyediaan data untuk stakeholder</h2>
+    <div class="dat" style="margin-top:36px">
+      <div class="orbitwrap rv z" style="--d:.15s" aria-hidden="true">
+        <div class="orbit">
+          <div class="hub">OJK<br>DIY</div>
+          <div class="node" style="--a:0deg">1</div><div class="node" style="--a:90deg">2</div>
+          <div class="node" style="--a:180deg">3</div><div class="node" style="--a:270deg">4</div>
+        </div>
+      </div>
+      <div class="list persp">
+        <div class="glass tilt item rv r" style="--d:.2s"><div class="i">1</div><div><h3>Bank Indonesia</h3><p>Jaringan kantor bank dan pembiayaan, serta aset BPR dan BPRS.</p></div></div>
+        <div class="glass tilt item rv r" style="--d:.3s"><div class="i">2</div><div><h3>BPS DIY</h3><p>Produk Domestik Regional Bruto (PDRB).</p></div></div>
+        <div class="glass tilt item rv r" style="--d:.4s"><div class="i">3</div><div><h3>Pemerintah provinsi, kota, dan kabupaten</h3><p>Data penyaluran kredit dan data terkait lainnya.</p></div></div>
+        <div class="glass tilt item rv r" style="--d:.5s"><div class="i">4</div><div><h3>Peringkat individu bank</h3><p>Penyediaan data peringkat individu bank.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="slide deep" id="s7" data-t="Publikasi">
+  <svg class="bgrings" viewBox="0 0 620 620" fill="none" aria-hidden="true"><circle cx="310" cy="310" r="300" stroke="#fff" stroke-opacity=".08"/><circle cx="310" cy="310" r="220" stroke="#b48a3e" stroke-opacity=".6"/><circle cx="310" cy="310" r="140" stroke="#fff" stroke-opacity=".12"/><circle cx="310" cy="310" r="50" fill="#c8102e"/></svg>
+  <div class="wrap">
+    <div class="kicker rv">Publikasi data</div>
+    <h2 class="rv" style="--d:.08s">Publikasi bulanan perkembangan sektor jasa keuangan</h2>
+    <p class="sub rv" style="--d:.14s">Dua publikasi terbit setiap bulan dan dapat diakses melalui tautan berikut.</p>
+    <div class="pub persp">
+      <div class="glass tilt rv l" style="--d:.2s"><div><h3>Leaflet</h3><p>Leaflet perkembangan sektor jasa keuangan per bulan.</p><a class="btn" href="http://bit.ly/leafletojkdiy" target="_blank" rel="noopener">bit.ly/leafletojkdiy <span aria-hidden="true">→</span></a></div></div>
+      <div class="glass tilt rv r" style="--d:.3s"><div><h3>Pointer</h3><p>Pointer perkembangan sektor jasa keuangan per bulan.</p><a class="btn r" href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">bit.ly/asesmenkojkdiy <span aria-hidden="true">→</span></a></div></div>
+    </div>
+    <div class="thanks rv z" style="--d:.4s">
+      <div class="lg"><img src="logo ojk.png" alt="Logo Otoritas Jasa Keuangan"></div>
+      <div><h2>Terima kasih</h2><p>Humas dan PPID Otoritas Jasa Keuangan Daerah Istimewa Yogyakarta</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmt=new Intl.NumberFormat('id-ID');
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var dots=document.getElementById('dots'), count=document.getElementById('count'), prog=document.getElementById('prog');
+  var cur=0;
+
+  slides.forEach(function(s,i){
+    var a=document.createElement('a'); a.href='#'+s.id; a.title=s.dataset.t; a.setAttribute('aria-label','Slide '+(i+1)+': '+s.dataset.t);
+    dots.appendChild(a);
+  });
+
+  var timers=new WeakMap();
+  function runCount(el){
+    var target=+el.dataset.n, fin=el.dataset.s||fmt.format(target);
+    cancel(el);
+    if(reduce){el.textContent=fin;return;}
+    var t0=null,dur=1400;
+    function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);
+      el.textContent=(p>=1)?fin:fmt.format(Math.round(target*e)); if(p<1)timers.set(el,requestAnimationFrame(step)); }
+    el.textContent='0'; timers.set(el,requestAnimationFrame(step));
+  }
+  function cancel(el){var t=timers.get(el); if(t)cancelAnimationFrame(t);}
+  function resetCount(el){cancel(el);}
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var s=e.target;
+      if(e.isIntersecting){
+        s.classList.add('in');
+        s.querySelectorAll('[data-n]').forEach(runCount);
+      }else{
+        s.classList.remove('in');
+        s.querySelectorAll('[data-n]').forEach(resetCount);
+      }
+    });
+  },{threshold:.28});
+  slides.forEach(function(s){io.observe(s)});
+
+  var links=[].slice.call(dots.children);
+  function onScroll(){
+    var mid=scrollY+innerHeight*.5; var idx=0;
+    slides.forEach(function(s,i){ if(s.offsetTop<=mid) idx=i; });
+    if(idx!==cur||!links[idx].classList.contains('on')){
+      cur=idx; links.forEach(function(a,i){a.classList.toggle('on',i===idx)});
+      count.textContent=('0'+(idx+1)).slice(-2)+' / 0'+slides.length;
+    }
+    var h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.width=(h>0?scrollY/h*100:0)+'%';
+    var w=document.getElementById('world');
+    if(w&&!reduce){ var p=Math.min(scrollY/innerHeight,1.2); w.style.setProperty('--rx',(62-p*28)+'deg'); w.style.setProperty('--rz',(p*60)+'deg'); }
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  slides[0].querySelectorAll('[data-n]').forEach(runCount);
+
+  addEventListener('keydown',function(e){
+    var k=e.key, d=0;
+    if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown')d=1;
+    else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp')d=-1;
+    else if(k==='Home'){d=-99}else if(k==='End'){d=99}
+    if(!d)return; e.preventDefault();
+    var i=Math.max(0,Math.min(slides.length-1,d===-99?0:d===99?slides.length-1:cur+d));
+    slides[i].scrollIntoView({behavior:reduce?'auto':'smooth'});
+  });
+
+  if(!reduce && matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('.tilt').forEach(function(el){
+      var back;
+      el.addEventListener('pointermove',function(e){
+        if(!el.closest('.slide').classList.contains('in'))return;
+        clearTimeout(back);
+        var r=el.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+        el.style.transition='transform .12s linear';el.style.transitionDelay='0s';
+        el.style.transform='perspective(900px) rotateY('+(x*16)+'deg) rotateX('+(-y*16)+'deg) translateZ(14px)';
+      });
+      el.addEventListener('pointerleave',function(){
+        el.style.transition='transform .6s cubic-bezier(.2,.75,.2,1)';el.style.transform='';
+        back=setTimeout(function(){el.style.transition='';el.style.transitionDelay='';},650);
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
