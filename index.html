@@ -956,11 +956,14 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
 
     <div class="vid-wrap rv" style="--d:.14s">
       <div class="vid-aspect">
-        <iframe src="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/preview" allow="autoplay; fullscreen" allowfullscreen title="Tayangan Video Layanan Informasi Publik PPID OJK DIY"></iframe>
+        <video controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0D111D">
+          <source src="Kompres Video PPID.mp4" type="video/mp4">
+          Peramban Anda tidak mendukung pemutar video HTML5.
+        </video>
       </div>
       <div class="vid-foot">
         <span>Tekan tombol putar di tengah layar video untuk menyaksikan tayangan secara langsung.</span>
-        <a class="btn-crisp" href="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/view?usp=sharing" target="_blank" rel="noopener">Buka di Google Drive ↗</a>
+        <a class="btn-crisp" href="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/view?usp=sharing" target="_blank" rel="noopener">Tautan Google Drive ↗</a>
       </div>
     </div>
   </div>
@@ -977,8 +980,49 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
       <div class="sec-date rv" style="--d:.1s">TW III Tahun 2026</div>
     </div>
 
-    <!-- 4 Kartu Utama: Perbankan & IKNB Kantor Pusat -->
-    <div class="ijk-grid-4">
+    <!-- Peta DIY + 4 Kartu Utama: Perbankan & IKNB Kantor Pusat -->
+    <div style="display:grid;grid-template-columns:1fr 1.65fr;gap:24px;align-items:stretch;margin-bottom:24px">
+      <div class="map-frame rv l" style="--d:.08s;display:flex;flex-direction:column;justify-content:space-between">
+        <div>
+          <h3>Peta Wilayah DIY</h3>
+          <p>Sebaran Industri Jasa Keuangan di 5 kabupaten dan kota Daerah Istimewa Yogyakarta.</p>
+        </div>
+        <svg class="diy-svg" viewBox="0 0 600 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peta Industri Jasa Keuangan 5 kabupaten dan kota DIY">
+          <g transform="translate(6,8)" fill="#0D111D" opacity="0.14">
+            <path d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
+            <path d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
+            <path d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
+            <path d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
+            <path d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
+          </g>
+          <path class="kab" fill="#DCE8FC" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round" d="M88,118 L128,96 L154,88 L174,104 L164,132 L176,158 L170,192 L162,230 L146,278 L112,268 L74,252 L48,224 L54,186 L68,154 Z"/>
+          <path class="kab" fill="#6EA5F7" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round" d="M226,22 L252,20 L272,38 L292,50 L314,70 L328,108 L314,132 L294,142 L290,158 L266,162 L256,144 L214,144 L204,160 L180,154 L164,132 L176,106 L190,88 L206,62 Z"/>
+          <path class="kab" fill="#F7FAFF" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round" d="M170,160 L212,158 L212,176 L236,184 L260,178 L272,190 L282,216 L268,248 L274,284 L256,316 L210,300 L146,278 L162,230 L170,192 Z"/>
+          <path class="kab" fill="#C8102E" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round" d="M214,144 L256,144 L260,178 L236,184 L212,176 Z"/>
+          <path class="kab" fill="#EAF2FF" stroke="#0D111D" stroke-width="1.8" stroke-linejoin="round" d="M294,142 L338,140 L376,134 L414,144 L450,152 L478,186 L516,214 L538,246 L526,294 L542,334 L506,368 L454,376 L392,356 L326,340 L256,316 L274,284 L268,248 L282,216 L272,190 L290,158 Z"/>
+          <g font-family="Poppins,sans-serif" font-size="12" font-weight="600">
+            <rect x="210" y="70" width="84" height="24" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <text x="252" y="86" text-anchor="middle" fill="#0D111D">Sleman</text>
+            <rect x="64" y="170" width="102" height="24" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <text x="115" y="186" text-anchor="middle" fill="#0D111D">Kulon Progo</text>
+            <rect x="180" y="138" width="128" height="24" rx="2" fill="#C8102E" stroke="#0D111D" stroke-width="1.2"/>
+            <text x="244" y="154" text-anchor="middle" fill="#FFFFFF">Kota Yogyakarta</text>
+            <rect x="176" y="232" width="76" height="24" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <text x="214" y="248" text-anchor="middle" fill="#0D111D">Bantul</text>
+            <rect x="352" y="244" width="110" height="24" rx="2" fill="#FFFFFF" stroke="#0D111D" stroke-width="1.2"/>
+            <text x="407" y="260" text-anchor="middle" fill="#0D111D">Gunungkidul</text>
+          </g>
+        </svg>
+        <div class="map-leg">
+          <span><i style="background:#6EA5F7"></i>Sleman</span>
+          <span><i style="background:#C8102E"></i>Kota Yogyakarta</span>
+          <span><i style="background:#DCE8FC"></i>Kulon Progo</span>
+          <span><i style="background:#F7FAFF"></i>Bantul</span>
+          <span><i style="background:#EAF2FF"></i>Gunungkidul</span>
+        </div>
+      </div>
+
+      <div class="ijk-grid-4" style="grid-template-columns:repeat(2,1fr);margin-bottom:0">
       <div class="ijk-card rv" style="--d:.08s;--ac:#C8102E">
         <div class="ijk-head">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.8"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
@@ -1031,6 +1075,7 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
           <ul class="ijk-sub"><li>Termasuk 3 BWM</li></ul>
         </div>
       </div>
+    </div>
     </div>
 
     <!-- IKNB Berkantor Cabang (KC) di DIY -->
