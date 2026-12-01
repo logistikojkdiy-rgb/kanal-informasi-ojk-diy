@@ -269,6 +269,42 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
 .map-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:600;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px}
 .foot-btm{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:var(--ink3)}
 
+/* ---------- TAMBAHAN: DISABILITAS NOTE, RESEARCH LINK, CAROUSEL PARALLAX, GRAFIK DATA RUTIN, VIDEO PPID ---------- */
+.edu-dis-note{margin-top:14px;padding:12px 16px;background:var(--sky-soft);border:1.5px solid var(--sky);border-left:4px solid var(--red);font-size:13.5px;color:var(--ink);line-height:1.55}
+.res-redirect{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:rgba(255,255,255,.85);line-height:1.55}
+.res-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:8px 14px;background:var(--red);color:#fff;font-size:12.5px;font-weight:600;border-radius:2px;text-decoration:none;transition:background .2s}
+.res-btn:hover{background:#A50C25}
+
+.car-frame{background:var(--white);border:1.5px solid var(--border);padding:20px;box-shadow:6px 6px 0 rgba(13,17,29,.08);overflow:hidden}
+.car-viewport{overflow:hidden;position:relative;border:1px solid var(--line);background:var(--bg)}
+.car-track{display:flex;transition:transform .65s cubic-bezier(.22,1,.36,1);will-change:transform}
+.car-slide{min-width:100%;display:grid;grid-template-columns:1.35fr 1fr;gap:0;align-items:stretch}
+@media(max-width:820px){.car-slide{grid-template-columns:1fr}}
+.car-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0D111D}
+.car-media img{width:100%;height:112%;object-fit:cover;display:block;transition:transform .3s ease-out}
+.car-cap{padding:28px 30px;display:flex;flex-direction:column;justify-content:center;background:var(--white)}
+.car-tag{display:inline-block;align-self:flex-start;padding:4px 10px;font-size:11.5px;font-weight:600;background:var(--sky-soft);color:var(--ink);border:1px solid var(--sky);margin-bottom:12px}
+.car-cap h3{font-size:20px;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.car-cap p{font-size:14px;color:var(--ink2);line-height:1.65}
+.car-bar{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;flex-wrap:wrap}
+.car-dots{display:flex;gap:8px;flex-wrap:wrap}
+.car-dots button{width:24px;height:6px;border:none;background:var(--line);cursor:pointer;padding:0;transition:background .2s,width .2s}
+.car-dots button.on{background:var(--red);width:36px}
+.car-nav{display:flex;gap:8px}
+.car-nav button{width:38px;height:38px;border:1.5px solid var(--border);background:var(--white);color:var(--ink);font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.car-nav button:hover{background:var(--ink);color:#fff}
+
+.data-chart-box{background:var(--white);border:1.5px solid var(--border);padding:28px 30px 24px;box-shadow:5px 5px 0 rgba(13,17,29,.08);margin-bottom:36px}
+.data-bars{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;height:230px;align-items:end;padding:24px 12px 0;border-bottom:1.5px solid var(--ink);background:repeating-linear-gradient(to top,transparent 0,transparent 45px,var(--line) 45px,var(--line) 46px)}
+@media(max-width:760px){.data-bars{grid-template-columns:repeat(3,1fr);height:auto;gap:20px 12px;padding-bottom:12px;background:none}}
+.data-note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
+@media(max-width:760px){.data-note-grid{grid-template-columns:1fr}}
+
+.vid-wrap{background:var(--white);border:1.5px solid var(--border);padding:20px;box-shadow:6px 6px 0 rgba(13,17,29,.08)}
+.vid-aspect{position:relative;width:100%;padding-top:56.25%;background:#0D111D;border:1px solid var(--line);overflow:hidden}
+.vid-aspect iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;font-size:13.5px;color:var(--ink2)}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv,.hbar-fill,.col3d,.mb,.w-fill,.moda-fill{transition:none!important}
@@ -555,6 +591,9 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
           <div class="ek-cell"><b data-n="28495">28.495</b><span>Peserta Edukasi</span></div>
           <div class="ek-cell"><b data-n="5">5</b><span>Kabupaten / Kota</span></div>
         </div>
+        <div class="edu-dis-note rv" style="--d:.15s">
+          Dari <strong>121 kegiatan edukasi</strong> tersebut, terdapat <strong>2 kegiatan edukasi bagi penyandang disabilitas</strong> bersama HWDI DIY dan OHANA Indonesia.
+        </div>
 
         <div class="edu-split">
           <div class="edu-box rv l" style="--d:.18s">
@@ -589,13 +628,17 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F4C430" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             Fasilitasi Penelitian OJK DIY (2026)
           </h3>
-          <p>Agenda fasilitasi wawancara penelitian yang diterima selama 2026:</p>
+          <p>Terdapat <strong>17 surat permohonan penelitian</strong> pada tahun 2026. Sebanyak <strong>4 permohonan</strong> difasilitasi wawancara oleh OJK DIY:</p>
           <table class="res-tbl" aria-label="Fasilitasi wawancara penelitian 2026">
             <tr><td>1. Fasilitasi Wawancara</td><td>29 Januari 2026</td></tr>
             <tr><td>2. Fasilitasi Wawancara</td><td>18 Februari 2026</td></tr>
             <tr><td>3. Fasilitasi Wawancara</td><td>12 Agustus 2026</td></tr>
             <tr><td>4. Fasilitasi Wawancara</td><td>19 November 2026</td></tr>
           </table>
+          <div class="res-redirect">
+            <div>Sebanyak <strong>13 permohonan lainnya</strong> terkait fasilitas wawancara penelitian diarahkan kepada OJK Pusat melalui tautan resmi:</div>
+            <a class="res-btn" href="https://www.ojk.go.id/id/Pages/Penelitian-Mahasiswa.aspx" target="_blank" rel="noopener">Portal Penelitian Mahasiswa OJK ↗</a>
+          </div>
         </div>
       </div>
 
@@ -664,6 +707,97 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
   </div>
 </section>
 
+<!-- 5B. DOKUMENTASI EDUKASI PENYANDANG DISABILITAS (CAROUSEL ANIMASI + PARALLAX) -->
+<section class="band" id="dokumentasi">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Dokumentasi Edukasi Penyandang Disabilitas</h2>
+        <p class="rv" style="--d:.06s">Pelaksanaan dua kegiatan edukasi keuangan inklusif bersama Himpunan Wanita Disabilitas Indonesia (HWDI) DIY dan OHANA Indonesia.</p>
+      </div>
+      <div class="sec-date rv" style="--d:.1s">2 Kegiatan Khusus Disabilitas</div>
+    </div>
+
+    <div class="car-frame rv" style="--d:.14s" data-px="-10">
+      <div class="car-viewport" id="eduCarousel">
+        <div class="car-track" id="carTrack">
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi hwdi 1.jpg" alt="Edukasi Keuangan HWDI DIY Foto 1" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi HWDI DIY • Foto 1 dari 4</span>
+              <h3>Himpunan Wanita Disabilitas Indonesia (HWDI) DIY</h3>
+              <p>Sambutan pembukaan kegiatan edukasi keuangan inklusif bersama anggota Himpunan Wanita Disabilitas Indonesia Daerah Istimewa Yogyakarta pada 5 Oktober 2026.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi hwdi 2.jpg" alt="Edukasi Keuangan HWDI DIY Foto 2" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi HWDI DIY • Foto 2 dari 4</span>
+              <h3>Suasana Ruang Pertemuan HWDI DIY</h3>
+              <p>Peserta mengikuti kegiatan literasi keuangan bersama dalam suasana yang aksesibel, ramah, dan interaktif.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi hwdi 3.jpg" alt="Edukasi Keuangan HWDI DIY Foto 3" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi HWDI DIY • Foto 3 dari 4</span>
+              <h3>Sesi Diskusi Peserta HWDI DIY</h3>
+              <p>Peserta menyimak materi pengenalan produk dan layanan jasa keuangan yang aman serta perlindungan konsumen.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi hwdi 4.jpg" alt="Edukasi Keuangan HWDI DIY Foto 4" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi HWDI DIY • Foto 4 dari 4</span>
+              <h3>Pemaparan Capaian Literasi dan Inklusi Keuangan</h3>
+              <p>Penyampaian materi mengenai indeks literasi dan inklusi keuangan Daerah Istimewa Yogyakarta tahun 2026.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi ohana 1.jpg" alt="Edukasi Keuangan OHANA Indonesia Foto 1" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi OHANA • Foto 1 dari 4</span>
+              <h3>Edukasi Keuangan Bersama OHANA Indonesia</h3>
+              <p>Dokumentasi kegiatan edukasi keuangan inklusif bagi penyandang disabilitas bersama mitra Organisasi Harapan Nusantara (OHANA).</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi ohana 2.jpg" alt="Edukasi Keuangan OHANA Indonesia Foto 2" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi OHANA • Foto 2 dari 4</span>
+              <h3>Penyampaian Materi Literasi Keuangan</h3>
+              <p>Sesi pemaparan perencanaan keuangan dan kewaspadaan terhadap aktivitas keuangan ilegal bagi peserta OHANA.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi ohana 3.jpg" alt="Edukasi Keuangan OHANA Indonesia Foto 3" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi OHANA • Foto 3 dari 4</span>
+              <h3>Pendampingan dan Tanya Jawab Inklusif</h3>
+              <p>Interaksi aktif antara narasumber OJK DIY dan peserta penyandang disabilitas untuk memastikan pemahaman materi secara menyeluruh.</p>
+            </div>
+          </article>
+          <article class="car-slide">
+            <div class="car-media"><img src="edukasi ohana 4.jpg" alt="Edukasi Keuangan OHANA Indonesia Foto 4" loading="lazy"></div>
+            <div class="car-cap">
+              <span class="car-tag">Edukasi OHANA • Foto 4 dari 4</span>
+              <h3>Paparan Kondisi Literasi Keuangan Nasional</h3>
+              <p>Narasumber OJK DIY memaparkan perkembangan tingkat literasi dan inklusi keuangan di ruang kegiatan OHANA.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="car-bar">
+        <div class="car-dots" id="carDots" aria-label="Navigasi slide dokumentasi"></div>
+        <div class="car-nav">
+          <button type="button" id="carPrev" aria-label="Foto sebelumnya">←</button>
+          <button type="button" id="carNext" aria-label="Foto berikutnya">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 6. SLIK / OJK CHECKING & PENGADUAN WALK-IN (1 TAMPILAN DETAIL) -->
 <section class="band ice" id="slik">
   <div class="wrap">
@@ -725,32 +859,37 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
   </div>
 </section>
 
-<!-- 7. BANTUAN DATA STAKEHOLDER & PUBLIKASI BERKALA -->
+<!-- 7. BANTUAN DATA STAKEHOLDER (GRAFIK) & PUBLIKASI BERKALA -->
 <section class="band white" id="publikasi">
   <div class="wrap">
     <div class="sec-top">
       <div>
-        <h2 class="rv">Bantuan Rutin Data dan Publikasi Berkala</h2>
-        <p class="rv" style="--d:.06s">Penyediaan data rutin untuk pemangku kepentingan serta akses publikasi Leaflet dan Pointer perkembangan sektor jasa keuangan.</p>
+        <h2 class="rv">Permintaan Data Rutin dan Publikasi Berkala</h2>
+        <p class="rv" style="--d:.06s">Frekuensi penyediaan data rutin kepada pemangku kepentingan selama tahun 2026 serta akses publikasi Leaflet dan Pointer.</p>
       </div>
+      <div class="sec-date rv" style="--d:.1s">Total: 27 Permintaan Data</div>
     </div>
 
-    <div class="stake-grid rv" style="--d:.12s">
-      <div class="st-cell">
-        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">01</span></div>
-        <div><h3>Bank Indonesia</h3><p>Jaringan Kantor Bank dan Pembiayaan serta Aset BPR/BPRS.</p></div>
+    <div class="data-chart-box rv" style="--d:.12s">
+      <div class="s-head">
+        <div>
+          <h3>Grafik Permintaan Data Rutin Pemangku Kepentingan</h3>
+          <p>Rekapitulasi jumlah layanan permintaan data berdasarkan instansi dan kategori sepanjang tahun 2026</p>
+        </div>
+        <div class="s-tot"><b data-n="27">27</b><span>Total Permintaan</span></div>
       </div>
-      <div class="st-cell">
-        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">02</span></div>
-        <div><h3>BPS DIY</h3><p>Produk Domestik Regional Bruto (PDRB).</p></div>
+      <div class="data-bars" aria-label="Grafik batang 3D permintaan data rutin">
+        <div class="mb-w"><div class="mb" style="--h:100%;--c:#C8102E;--ct:#F16B7E;--d:.06s"><span class="mv" style="color:var(--red)">11×</span></div><span class="mb-l"><strong>Bank Indonesia</strong></span></div>
+        <div class="mb-w"><div class="mb" style="--h:81.8%;--c:#0D111D;--ct:#3A4358;--d:.12s"><span class="mv">9×</span></div><span class="mb-l"><strong>Pemda (DIY, Bantul, Kota)</strong></span></div>
+        <div class="mb-w"><div class="mb" style="--h:27.3%;--c:#6EA5F7;--ct:#C9DFFC;--d:.18s"><span class="mv">3×</span></div><span class="mb-l">BPS DIY</span></div>
+        <div class="mb-w"><div class="mb" style="--h:18.2%;--c:#DCE8FC;--ct:#F7FAFF;--d:.24s"><span class="mv">2×</span></div><span class="mb-l">Peringkat Hadiah</span></div>
+        <div class="mb-w"><div class="mb" style="--h:9.1%;--c:#EAF2FF;--ct:#FFFFFF;--d:.30s"><span class="mv">1×</span></div><span class="mb-l">Ombudsman</span></div>
+        <div class="mb-w"><div class="mb" style="--h:9.1%;--c:#EAF2FF;--ct:#FFFFFF;--d:.36s"><span class="mv">1×</span></div><span class="mb-l">Penelitian</span></div>
       </div>
-      <div class="st-cell">
-        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">03</span></div>
-        <div><h3>Pemprov, Kota &amp; Kabupaten</h3><p>Data penyaluran kredit dan data terkait lainnya.</p></div>
-      </div>
-      <div class="st-cell">
-        <div class="st-top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.6"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span style="font-size:12px;font-weight:600;color:var(--ink3)">04</span></div>
-        <div><h3>Peringkat Individu Bank</h3><p>Penyediaan data peringkat individu bank.</p></div>
+      <div class="data-note-grid">
+        <div><strong>Bank Indonesia (11×):</strong> Jaringan kantor bank, pembiayaan, dan aset BPR/BPRS.</div>
+        <div><strong>Pemerintah Daerah (9×):</strong> Pemprov DIY (3×), Kab. Bantul (3×), dan Kota Yogyakarta (3×) setiap triwulan.</div>
+        <div><strong>BPS DIY (3×), Peringkat Hadiah (2×), Ombudsman (1×), Penelitian (1×):</strong> Data PDRB triwulanan serta permintaan tahunan.</div>
       </div>
     </div>
 
@@ -771,6 +910,29 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
           <p>Publikasi Pointer Perkembangan Sektor Jasa Keuangan per tiga bulan (triwulan).</p>
         </div>
         <div><a class="btn-crisp solid" href="http://bit.ly/asesmenkojkdiy" target="_blank" rel="noopener">bit.ly/asesmenkojkdiy ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. TAYANGAN VIDEO LAYANAN PPID OJK DIY -->
+<section class="band ice" id="video-ppid">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Tayangan Layanan Informasi Publik (PPID)</h2>
+        <p class="rv" style="--d:.06s">Video tayangan sosialisasi dan profil layanan Pejabat Pengelola Informasi dan Dokumentasi (PPID) OJK DIY.</p>
+      </div>
+      <div class="sec-date rv" style="--d:.1s">Video Resmi PPID</div>
+    </div>
+
+    <div class="vid-wrap rv" style="--d:.14s">
+      <div class="vid-aspect">
+        <iframe src="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/preview" allow="autoplay; fullscreen" allowfullscreen title="Tayangan Video Layanan Informasi Publik PPID OJK DIY"></iframe>
+      </div>
+      <div class="vid-foot">
+        <span>Tekan tombol putar di tengah layar video untuk menyaksikan tayangan secara langsung.</span>
+        <a class="btn-crisp" href="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/view?usp=sharing" target="_blank" rel="noopener">Buka di Google Drive ↗</a>
       </div>
     </div>
   </div>
@@ -898,6 +1060,40 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
   }
   addEventListener('scroll',onScroll,{passive:true});
   onScroll();
+
+  /* Carousel Dokumentasi Edukasi Bergerak Otomatis + Parallax Gambar */
+  var track=document.getElementById('carTrack');
+  var dotsBox=document.getElementById('carDots');
+  var prevBtn=document.getElementById('carPrev');
+  var nextBtn=document.getElementById('carNext');
+  var vp=document.getElementById('eduCarousel');
+  if(track && dotsBox){
+    var slides=track.querySelectorAll('.car-slide');
+    var idx=0, total=slides.length, autoTimer=null;
+    slides.forEach(function(_,i){
+      var b=document.createElement('button');
+      b.type='button';
+      b.setAttribute('aria-label','Slide '+(i+1));
+      b.addEventListener('click',function(){go(i);resetAuto();});
+      dotsBox.appendChild(b);
+    });
+    var dots=dotsBox.querySelectorAll('button');
+    function go(n){
+      idx=(n+total)%total;
+      track.style.transform='translate3d(-'+(idx*100)+'%,0,0)';
+      dots.forEach(function(d,i){d.classList.toggle('on',i===idx);});
+    }
+    function startAuto(){ if(!reduce){ autoTimer=setInterval(function(){go(idx+1);},4200); } }
+    function resetAuto(){ clearInterval(autoTimer); startAuto(); }
+    if(prevBtn) prevBtn.addEventListener('click',function(){go(idx-1);resetAuto();});
+    if(nextBtn) nextBtn.addEventListener('click',function(){go(idx+1);resetAuto();});
+    if(vp){
+      vp.addEventListener('mouseenter',function(){clearInterval(autoTimer);});
+      vp.addEventListener('mouseleave',startAuto);
+    }
+    go(0);
+    startAuto();
+  }
 })();
 </script>
 </body>
