@@ -306,6 +306,33 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
 .vid-aspect iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;font-size:13.5px;color:var(--ink2)}
 
+/* ---------- 9. PETA INDUSTRI JASA KEUANGAN DIY (TW III 2026) ---------- */
+.ijk-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:24px}
+@media(max-width:980px){.ijk-grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ijk-grid-4{grid-template-columns:1fr}}
+.ijk-card{background:var(--white);border:1.5px solid var(--border);border-top:4px solid var(--ac,var(--red));padding:22px 20px;box-shadow:5px 5px 0 rgba(13,17,29,.07);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.ijk-card:hover{transform:translateY(-3px);box-shadow:7px 7px 0 rgba(13,17,29,.1)}
+.ijk-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ijk-head h3{font-size:15px;font-weight:700;color:var(--ink);line-height:1.3}
+.ijk-stat{margin-bottom:12px}
+.ijk-stat:last-child{margin-bottom:0}
+.ijk-stat b{font-size:26px;font-weight:700;color:var(--ac,var(--red));line-height:1.1;margin-right:6px}
+.ijk-stat span{font-size:13px;font-weight:600;color:var(--ink)}
+.ijk-sub{list-style:none;margin-top:4px;padding-left:2px;font-size:12.5px;color:var(--ink2);line-height:1.55}
+.ijk-sub li::before{content:"• ";color:var(--ink3);font-weight:700}
+
+.ijk-sub-sec{margin-top:24px}
+.ijk-sub-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.ijk-sub-title::before{content:"";width:8px;height:8px;background:var(--red);display:inline-block}
+.ijk-kc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:860px){.ijk-kc-grid{grid-template-columns:repeat(2,1fr)}}
+.ijk-pm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:720px){.ijk-pm-grid{grid-template-columns:1fr}}
+.ijk-mini{background:var(--white);border:1.5px solid var(--border);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:4px 4px 0 rgba(13,17,29,.06);transition:transform .2s var(--ease)}
+.ijk-mini:hover{transform:translateY(-2px)}
+.ijk-mini span{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.ijk-mini b{font-size:24px;font-weight:700;color:var(--red);white-space:nowrap}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv,.hbar-fill,.col3d,.mb,.w-fill,.moda-fill{transition:none!important}
@@ -934,6 +961,96 @@ footer.site-foot{background:var(--white);border-top:1.5px solid var(--border);pa
       <div class="vid-foot">
         <span>Tekan tombol putar di tengah layar video untuk menyaksikan tayangan secara langsung.</span>
         <a class="btn-crisp" href="https://drive.google.com/file/d/11hoFGIJKCWEpoOSQFxsHLSZlfHyeyEb1/view?usp=sharing" target="_blank" rel="noopener">Buka di Google Drive ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PETA INDUSTRI JASA KEUANGAN DIY (TW III TAHUN 2026) -->
+<section class="band white" id="peta-ijk">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Peta Industri Jasa Keuangan DIY</h2>
+        <p class="rv" style="--d:.06s">Sebaran kantor pusat dan kantor cabang industri perbankan, industri keuangan nonbank (IKNB), serta pasar modal di Daerah Istimewa Yogyakarta.</p>
+      </div>
+      <div class="sec-date rv" style="--d:.1s">TW III Tahun 2026</div>
+    </div>
+
+    <!-- 4 Kartu Utama: Perbankan & IKNB Kantor Pusat -->
+    <div class="ijk-grid-4">
+      <div class="ijk-card rv" style="--d:.08s;--ac:#C8102E">
+        <div class="ijk-head">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.8"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+          <h3>Bank Umum</h3>
+        </div>
+        <div class="ijk-stat">
+          <b data-n="1">1</b><span>Kantor Pusat</span>
+          <ul class="ijk-sub"><li>PT BPD DIY</li></ul>
+        </div>
+        <div class="ijk-stat">
+          <b data-n="57">57</b><span>Kantor Cabang</span>
+          <ul class="ijk-sub">
+            <li>44 KC BUK</li>
+            <li>13 KC BUS + UUS</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ijk-card rv" style="--d:.14s;--ac:#0D111D">
+        <div class="ijk-head">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D111D" stroke-width="1.8"><rect x="3" y="10" width="18" height="11" rx="1"/><polygon points="12 2 21 7 3 7"/></svg>
+          <h3>BPR</h3>
+        </div>
+        <div class="ijk-stat">
+          <b data-n="51">51</b><span>Kantor Pusat</span>
+          <ul class="ijk-sub">
+            <li>38 BPRK</li>
+            <li>13 BPRS</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ijk-card rv" style="--d:.20s;--ac:#C69214">
+        <div class="ijk-head">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C69214" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M8 11h8"/></svg>
+          <h3>Dana Pensiun, Modal Ventura &amp; Pergadaian</h3>
+        </div>
+        <div class="ijk-stat"><b data-n="6">6</b><span>KP Dana Pensiun</span></div>
+        <div class="ijk-stat"><b data-n="1">1</b><span>KP Modal Ventura</span></div>
+        <div class="ijk-stat"><b data-n="11">11</b><span>KP Pergadaian Swasta</span></div>
+      </div>
+
+      <div class="ijk-card rv" style="--d:.26s;--ac:#6EA5F7">
+        <div class="ijk-head">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          <h3>LKM / Syariah</h3>
+        </div>
+        <div class="ijk-stat">
+          <b data-n="6">6</b><span>Kantor Pusat</span>
+          <ul class="ijk-sub"><li>Termasuk 3 BWM</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- IKNB Berkantor Cabang (KC) di DIY -->
+    <div class="ijk-sub-sec rv" style="--d:.28s">
+      <div class="ijk-sub-title">Perusahaan Industri Keuangan Non Bank Berkantor Cabang (KC) di DIY</div>
+      <div class="ijk-kc-grid">
+        <div class="ijk-mini"><span>P2P Lending</span><b><i data-n="2" style="font-style:normal">2</i> KC</b></div>
+        <div class="ijk-mini"><span>Modal Ventura</span><b><i data-n="22" style="font-style:normal">22</i> KC</b></div>
+        <div class="ijk-mini"><span>PT Pegadaian (Persero)</span><b><i data-n="13" style="font-style:normal">13</i> KC</b></div>
+        <div class="ijk-mini"><span>PT Permodalan Nasional Madani</span><b><i data-n="1" style="font-style:normal">1</i> KC</b></div>
+      </div>
+    </div>
+
+    <!-- Pasar Modal Berkantor Cabang di DIY -->
+    <div class="ijk-sub-sec rv" style="--d:.32s">
+      <div class="ijk-sub-title">Perusahaan Pasar Modal di DIY</div>
+      <div class="ijk-pm-grid">
+        <div class="ijk-mini"><span>Agen Penjual Efek Reksa Dana</span><b data-n="49">49</b></div>
+        <div class="ijk-mini"><span>Perusahaan Efek</span><b data-n="54">54</b></div>
+        <div class="ijk-mini"><span>Emiten (Kantor Pusat)</span><b data-n="7" style="color:var(--ink)">7</b></div>
       </div>
     </div>
   </div>
