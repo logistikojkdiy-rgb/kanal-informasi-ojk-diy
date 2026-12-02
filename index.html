@@ -682,6 +682,31 @@ html.dark .map-leg, html.dark .s-foot, html.dark .vid-foot{
   border-top-color:#25324B !important;
 }
 
+
+/* ---------- 1C. PENGADUAN WILAYAH KERJA DIY (PIE CHART) ---------- */
+.pw-grid{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:center}
+@media(max-width:860px){.pw-grid{grid-template-columns:1fr}}
+.pw-chart-card{background:var(--white);border:1px solid #E2E8F0;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(13,17,29,.04)}
+.pw-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+@media(max-width:720px){.pw-stats{grid-template-columns:1fr}}
+.pw-stat-box{background:var(--white);border:1px solid #E2E8F0;border-top:3px solid var(--ac,var(--ink));padding:18px 20px;box-shadow:0 2px 10px rgba(13,17,29,.04)}
+.pw-stat-box b{display:block;font-size:28px;font-weight:700;color:var(--ac,var(--ink));line-height:1.1}
+.pw-stat-box span{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin-top:4px}
+html.dark .pw-chart-card, html.dark .pw-stat-box{background:#131B2E !important;border-color:#25324B !important;color:#F1F5F9 !important}
+html.dark .pw-stat-box b{color:#F1F5F9}
+html.dark .pw-stat-box span{color:#CBD5E1}
+html.dark .pw-chart-card svg text[fill="#0D111D"]{fill:#F1F5F9 !important}
+html.dark .pw-chart-card svg text[fill="#64748B"]{fill:#CBD5E1 !important}
+
+
+.pw-svg{filter:drop-shadow(0 10px 14px rgba(13,17,29,.18));transition:transform .25s ease}
+.pw-svg:hover{transform:translateY(-4px) scale(1.02)}
+.pw-slice{cursor:pointer;transition:stroke-width .2s ease, opacity .2s ease}
+.pw-slice:hover{stroke-width:38;opacity:.92}
+.pw-popup{display:none;margin-top:12px;padding:12px 16px;background:var(--white);border:1.5px solid var(--red);font-size:13px;color:var(--ink);line-height:1.5}
+.pw-popup.open{display:block}
+html.dark .pw-popup{background:#1A243B !important;color:#F1F5F9 !important;border-color:#F87171 !important}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv,.hbar-fill,.col3d,.mb,.w-fill,.moda-fill{transition:none!important}
@@ -944,6 +969,7 @@ html.dark .map-leg, html.dark .s-foot, html.dark .vid-foot{
     </div>
   </div>
 </section>
+
 
 <!-- 9. PETA INDUSTRI JASA KEUANGAN DIY (TW III TAHUN 2026) -->
 <section class="band white" id="peta-ijk">
@@ -1670,6 +1696,60 @@ html.dark .map-leg, html.dark .s-foot, html.dark .vid-foot{
 </section>
 
 
+<!-- 9A-0. PENGADUAN PER WILAYAH KERJA DIY (PIE CHART TIMBUL INTERAKTIF) -->
+<section class="band ice" id="pengaduan-wilayah">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <h2 class="rv">Pengaduan Konsumen per Wilayah Kerja OJK DIY</h2>
+        <p class="rv" style="--d:.06s">Klik bagian diagram lingkaran untuk melihat rincian status penyelesaian pengaduan konsumen.</p>
+      </div>
+      <div class="sec-date rv" style="--d:.1s">Total: 141 Pengaduan</div>
+    </div>
+
+    <div class="pw-grid">
+      <div class="pw-chart-card rv l" style="--d:.1s">
+        <svg class="pw-svg" width="220" height="220" viewBox="0 0 200 200" role="img" aria-label="Diagram lingkaran pengaduan interaktif">
+          <circle cx="100" cy="100" r="70" fill="none" stroke="#E2E8F0" stroke-width="34"/>
+          <g transform="rotate(-90 100 100)">
+            <circle class="pw-slice" id="sliceClosed" cx="100" cy="100" r="70" fill="none" stroke="#0A6FA8" stroke-width="34"
+                    stroke-dasharray="414.9 439.8" stroke-dashoffset="0"/>
+            <circle class="pw-slice" id="sliceActive" cx="100" cy="100" r="70" fill="none" stroke="#C8102E" stroke-width="34"
+                    stroke-dasharray="25.0 439.8" stroke-dashoffset="-414.9"/>
+          </g>
+          <text x="100" y="96" text-anchor="middle" font-family="Poppins,sans-serif" font-size="26" font-weight="700" fill="#0D111D">141</text>
+          <text x="100" y="116" text-anchor="middle" font-family="Poppins,sans-serif" font-size="11" font-weight="600" fill="#64748B">Klik Grafik</text>
+        </svg>
+        <div class="map-leg" style="justify-content:center;width:100%">
+          <span><i style="background:#0A6FA8"></i>Ditutup (94,3%)</span>
+          <span><i style="background:#C8102E"></i>Masih Aktif (5,7%)</span>
+        </div>
+        <div class="pw-popup" id="pwPopup"></div>
+      </div>
+
+      <div class="rv r" style="--d:.16s">
+        <div class="pw-stats">
+          <div class="pw-stat-box" style="--ac:#0D111D">
+            <b data-n="141">141</b>
+            <span>Total Pengaduan</span>
+          </div>
+          <div class="pw-stat-box" style="--ac:#0A6FA8">
+            <b data-n="133">133</b>
+            <span>Total Ditutup (94,3%)</span>
+          </div>
+          <div class="pw-stat-box" style="--ac:#C8102E">
+            <b data-n="8">8</b>
+            <span>Masih Aktif (5,7%)</span>
+          </div>
+        </div>
+        <div class="edu-dis-note" style="margin-top:0">
+          Keterangan Status Aktif (8 Pengaduan): Menunggu tanggapan konsumen dan penanganan dari Pelaku Usaha Jasa Keuangan (PUJK).
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 9A. LAPORAN IASC (INDONESIA ANTI-SCAM CENTRE) DIY -->
 <section class="band white" id="iasc">
   <div class="wrap">
@@ -2302,6 +2382,22 @@ html.dark .map-leg, html.dark .s-foot, html.dark .vid-foot{
       document.exitFullscreen().catch(function(){});
     }
   });
+
+
+  /* Interaksi Klik Pie Chart Pengaduan Wilayah Kerja */
+  var sClosed=document.getElementById('sliceClosed');
+  var sActive=document.getElementById('sliceActive');
+  var pwPop=document.getElementById('pwPopup');
+  if(pwPop){
+    if(sClosed) sClosed.addEventListener('click',function(){
+      pwPop.innerHTML='<strong>Pengaduan Ditutup: 133 (94,3%)</strong><br>Seluruh pengaduan tersebut telah selesai ditangani dan ditutup sesuai ketentuan.';
+      pwPop.classList.add('open');
+    });
+    if(sActive) sActive.addEventListener('click',function(){
+      pwPop.innerHTML='<strong>Pengaduan Masih Aktif: 8 (5,7%)</strong><br>Menunggu tanggapan konsumen dan penanganan lebih lanjut dari Pelaku Usaha Jasa Keuangan (PUJK).';
+      pwPop.classList.add('open');
+    });
+  }
 
 })();
 </script>
