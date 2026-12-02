@@ -731,8 +731,8 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
         <span class="prolog-tag">Prolog Tata Kelola</span>
         <h2>Keterbukaan Informasi Publik sebagai Pilar Tata Kelola OJK</h2>
         <div class="prolog-text">
-          <p id="tp1" data-text="Sebagai badan publik yang independen, OJK berkomitmen menerapkan prinsip tata kelola yang baik melalui keterbukaan dan akuntabilitas dalam pelaksanaan tugas, fungsi, dan kewenangannya. Keterbukaan informasi publik tidak hanya merupakan amanat peraturan perundang-undangan, tetapi juga menjadi bagian penting dalam mewujudkan tata kelola yang transparan, profesional, dan bertanggung jawab guna memperkuat kepercayaan masyarakat terhadap OJK."></p>
-          <p id="tp2" data-text="Sejalan dengan komitmen tersebut, Kantor OJK Daerah Istimewa Yogyakarta terus meningkatkan kualitas layanan informasi publik melalui penyediaan informasi yang akurat, mudah diakses, tepat waktu, dan dapat dipertanggungjawabkan, dengan tetap memperhatikan ketentuan mengenai informasi yang dikecualikan. Upaya ini merupakan wujud pelayanan publik yang berorientasi pada keterbukaan, kepastian informasi, dan peningkatan kepercayaan masyarakat terhadap OJK."></p>
+          <p id="tp1" data-html="Sebagai badan publik yang independen, <strong>OJK DIY berkomitmen menerapkan prinsip tata kelola yang baik</strong> melalui <strong>keterbukaan dan akuntabilitas dalam pelaksanaan tugas, fungsi, dan kewenangannya</strong>. Keterbukaan informasi publik tidak hanya merupakan amanat peraturan perundang-undangan, tetapi juga menjadi bagian penting dalam mewujudkan tata kelola yang transparan, profesional, dan bertanggung jawab guna memperkuat kepercayaan masyarakat terhadap OJK."></p>
+          <p id="tp2" data-html="Sejalan dengan komitmen tersebut, Kantor OJK Daerah Istimewa Yogyakarta terus meningkatkan kualitas <strong>layanan informasi publik melalui penyediaan informasi yang akurat, mudah diakses, tepat waktu, dan dapat dipertanggungjawabkan</strong>, dengan tetap <strong>memperhatikan ketentuan mengenai informasi yang dikecualikan</strong>. Upaya ini merupakan wujud pelayanan publik yang berorientasi pada keterbukaan, kepastian informasi, dan peningkatan kepercayaan masyarakat terhadap OJK."></p>
         </div>
       </div>
 
@@ -1913,37 +1913,55 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
     startAuto();
   }
 
-  /* Efek Ketikan (Typewriter) Prolog saat masuk viewport */
+  /* Efek Ketikan (Typewriter) Prolog mendukung tag <strong> saat masuk viewport */
   var prologSec=document.getElementById('prolog');
   var tp1=document.getElementById('tp1');
   var tp2=document.getElementById('tp2');
   if(prologSec && tp1 && tp2){
-    var txt1=tp1.getAttribute('data-text')||'';
-    var txt2=tp2.getAttribute('data-text')||'';
+    var html1=tp1.getAttribute('data-html')||'';
+    var html2=tp2.getAttribute('data-html')||'';
     var typingTimer=null, typedOnce=false;
+    function sliceHtml(src, len){
+      var out='', cnt=0, i=0, openTags=[];
+      while(i<src.length && cnt<len){
+        if(src[i]==='<'){
+          var end=src.indexOf('>',i);
+          if(end!==-1){
+            var tag=src.slice(i,end+1);
+            out+=tag;
+            if(tag[1]==='/') openTags.pop();
+            else openTags.push(tag.slice(1,-1).split(' ')[0]);
+            i=end+1;
+            continue;
+          }
+        }
+        out+=src[i]; cnt++; i++;
+      }
+      for(var k=openTags.length-1;k>=0;k--) out+='</'+openTags[k]+'>';
+      return out;
+    }
+    function plainLen(src){return src.replace(/<[^>]+>/g,'').length;}
     function typeProlog(){
-      if(reduce){ tp1.textContent=txt1; tp2.textContent=txt2; return; }
+      if(reduce){ tp1.innerHTML=html1; tp2.innerHTML=html2; return; }
       clearTimeout(typingTimer);
-      tp1.innerHTML='<span class="type-cursor"></span>';
-      tp2.textContent='';
-      var i=0, j=0, speed=11;
+      var l1=plainLen(html1), l2=plainLen(html2), i=0, j=0, speed=11;
       function step1(){
-        if(i<txt1.length){
+        if(i<l1){
           i+=2;
-          tp1.innerHTML=txt1.slice(0,i)+'<span class="type-cursor"></span>';
+          tp1.innerHTML=sliceHtml(html1,i)+'<span class="type-cursor"></span>';
           typingTimer=setTimeout(step1,speed);
         }else{
-          tp1.textContent=txt1;
+          tp1.innerHTML=html1;
           step2();
         }
       }
       function step2(){
-        if(j<txt2.length){
+        if(j<l2){
           j+=2;
-          tp2.innerHTML=txt2.slice(0,j)+'<span class="type-cursor"></span>';
+          tp2.innerHTML=sliceHtml(html2,j)+'<span class="type-cursor"></span>';
           typingTimer=setTimeout(step2,speed);
         }else{
-          tp2.innerHTML=txt2+'<span class="type-cursor"></span>';
+          tp2.innerHTML=html2+'<span class="type-cursor"></span>';
         }
       }
       step1();
