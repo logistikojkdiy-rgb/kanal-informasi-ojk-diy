@@ -578,6 +578,110 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
   100%{transform:rotateX(8deg) rotateY(-12deg) scale(0.98)}
 }
 
+
+/* Tombol Kecil Navbar: Theme Toggle & Fullscreen */
+.nav-tools{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.nav-icon-btn{width:34px;height:34px;border:1px solid var(--border);background:var(--white);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,color .15s,border-color .15s}
+.nav-icon-btn:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
+
+/* ========== DARK MODE MENYELURUH (KONTRASTING & BEBAS TUMPANG TINDIH) ========== */
+html.dark{
+  --bg:#0B0F19;
+  --ice:#0F1626;
+  --white:#131B2E;
+  --border:#25324B;
+  --line:#25324B;
+  --ink:#F1F5F9;
+  --ink2:#CBD5E1;
+  --ink3:#94A3B8;
+  --sky-soft:#19253D;
+}
+html.dark body{background:#0B0F19;color:#F1F5F9}
+html.dark .site-head{background:rgba(11,15,25,.92) !important;border-bottom-color:#25324B !important}
+html.dark .brand-link img, html.dark .foot-top img{filter:brightness(0) invert(1)}
+html.dark .band, html.dark .band.white, html.dark .hero{background:#0B0F19 !important}
+html.dark .band.ice, html.dark section.band:nth-of-type(even){background:#0F1626 !important}
+html.dark svg:not(.diy-svg)[stroke="#0D111D"], html.dark .st-top svg, html.dark .edu-box svg, html.dark .ijk-head svg, html.dark .kp-card svg, html.dark .conf-box svg{stroke:#F1F5F9 !important}
+html.dark .site-foot{background:#0B0F19 !important;border-top-color:#25324B !important}
+html.dark .map-frame, html.dark .slik-box, html.dark .pub-box, html.dark .car-frame,
+html.dark .data-chart-box, html.dark .ig-chart-panel, html.dark .ig-reels-wrap,
+html.dark .ijk-card, html.dark .ijk-mini, html.dark .prolog-box, html.dark .prolog-ill,
+html.dark .iasc-box, html.dark .ppid-info-card, html.dark .dip-pil, html.dark .dip-bar,
+html.dark .dip-tbl-wrap, html.dark .pres-dock, html.dark .nav-drop-menu,
+html.dark .vid-modal-box, html.dark .dip-modal-box, html.dark .edu-box, html.dark .kpi-box,
+html.dark .kp-card, html.dark .st-cell, html.dark .car-cap, html.dark .ig-reel-card{
+  background:#131B2E !important;
+  border-color:#25324B !important;
+  color:#F1F5F9 !important;
+}
+html.dark .dip-select, html.dark .dip-search, html.dark .ig-tab,
+html.dark .pres-btn, html.dark .pres-step, html.dark .car-nav button, html.dark .nav-icon-btn{
+  background:#1A243B !important;
+  border-color:#334155 !important;
+  color:#F1F5F9 !important;
+}
+html.dark .ig-tab.on, html.dark .pres-btn.active{
+  background:var(--red) !important;
+  border-color:var(--red) !important;
+  color:#FFFFFF !important;
+}
+html.dark .btn-crisp{border-color:#475569 !important;color:#F1F5F9 !important;background:#1A243B !important}
+html.dark .btn-crisp.solid{background:var(--red) !important;border-color:var(--red) !important;color:#FFFFFF !important}
+html.dark .ppid-qr-box{background:#19253D !important;border-color:#334155 !important}
+html.dark .ppid-qr-svg{background:#FFFFFF !important}
+html.dark .dip-badge-ts{background:#1E3A8A;color:#DBEAFE;border-color:#3B82F6}
+html.dark .dip-badge-bk{background:#1E293B;color:#E2E8F0;border-color:#475569}
+html.dark .dip-badge-sm{background:#7F1D1D;color:#FEE2E2;border-color:#EF4444}
+html.dark .mv, html.dark .mb-l, html.dark .sec-top h2, html.dark h3, html.dark h4, html.dark strong{color:#F1F5F9}
+html.dark .ppid-tbl td{border-bottom-color:#25324B !important;color:#CBD5E1 !important}
+html.dark .diy-svg rect[fill="#FFFFFF"]{fill:#1A243B !important;stroke:#475569 !important}
+html.dark .diy-svg text[fill="#0D111D"]{fill:#F1F5F9 !important}
+html.dark .diy-svg text[fill="#C8102E"]{fill:#F87171 !important}
+
+
+/* ========== DARK MODE PERBAIKAN KONTRAST MENYELURUH ========== */
+html.dark .hero h1, html.dark .prolog-box h2, html.dark .sec-top h2,
+html.dark .s-head h3, html.dark .s-tot b, html.dark .ek-cell b,
+html.dark .ijk-stat b, html.dark .ijk-stat span, html.dark .ijk-mini span,
+html.dark .w-row label, html.dark .w-row label b, html.dark .moda-item label, html.dark .moda-item label b,
+html.dark .sas-list li, html.dark .car-cap h3, html.dark .ppid-info-card h3,
+html.dark .foot-cols h4, html.dark .map-btn, html.dark .btn-link,
+html.dark .col3d .v, html.dark .mb .mv, html.dark .mb-l, html.dark .pres-idx{
+  color:#F1F5F9 !important;
+}
+html.dark .hero .lead, html.dark .prolog-text p, html.dark .sec-top p,
+html.dark .s-head p, html.dark .s-tot span, html.dark .ek-cell span,
+html.dark .ijk-sub, html.dark .car-cap p, html.dark .ppid-info-card p,
+html.dark .data-note-grid, html.dark .foot-cols p, html.dark .foot-cols li, html.dark .foot-cols a,
+html.dark .foot-btm, html.dark .dip-bar-meta, html.dark .ig-reels-head span,
+html.dark .main-nav a, html.dark .nav-drop-btn, html.dark .nav-drop-menu a{
+  color:#CBD5E1 !important;
+}
+html.dark .main-nav a:hover, html.dark .main-nav a.on, html.dark .nav-drop-btn:hover, html.dark .nav-drop-menu a:hover,
+html.dark .ek-cell b.red, html.dark .s-tot b.red, html.dark .ijk-mini b, html.dark .prolog-tag{
+  color:#F87171 !important;
+}
+html.dark .ek-cell, html.dark .edu-dis-note, html.dark .sec-date, html.dark .car-tag, html.dark .dip-pil-cnt,
+html.dark .foot-soc a, html.dark .sas-list li span{
+  background:#1A243B !important;
+  border-color:#334155 !important;
+  color:#F1F5F9 !important;
+}
+html.dark .res-panel{
+  background:#0D1322 !important;
+  border:1px solid #25324B !important;
+  color:#F1F5F9 !important;
+}
+html.dark .nav-cta{
+  background:var(--red) !important;
+  color:#FFFFFF !important;
+  border-color:var(--red) !important;
+}
+html.dark .map-leg, html.dark .s-foot, html.dark .vid-foot{
+  color:#CBD5E1 !important;
+  border-top-color:#25324B !important;
+}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv,.hbar-fill,.col3d,.mb,.w-fill,.moda-fill{transition:none!important}
@@ -618,7 +722,15 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
         </div>
       </div>
     </nav>
-    <a class="nav-cta" href="#kontak">Humas &amp; PPID</a>
+    <div class="nav-tools">
+      <button type="button" class="nav-icon-btn" id="themeToggle" title="Mode Gelap / Terang" aria-label="Ganti Mode Gelap atau Terang">
+        <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button type="button" class="nav-icon-btn" id="fsToggle" title="Layar Penuh (Fullscreen)" aria-label="Layar Penuh">
+        <svg id="fsIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+      </button>
+      <a class="nav-cta" href="#kontak">Humas &amp; PPID</a>
+    </div>
   </div>
 </header>
 
@@ -1531,6 +1643,10 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
       </div>
     </div>
 
+    <div class="edu-dis-note rv" style="--d:.18s;margin-top:0;margin-bottom:24px">
+      <strong>Waktu Layanan Penyediaan Data:</strong> Pemenuhan permintaan data rutin kepada pemangku kepentingan dilaksanakan dengan rata-rata waktu penyelesaian <strong>5 (lima) hari kerja</strong> sejak permohonan diterima secara lengkap.
+    </div>
+
     <div class="pub-grid">
       <div class="pub-box rv l" style="--d:.18s">
         <div>
@@ -2162,6 +2278,30 @@ body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
   };
   if(dipModalClose) dipModalClose.addEventListener('click',function(){ dipModal.classList.remove('open'); });
   if(dipModal) dipModal.addEventListener('click',function(e){ if(e.target===dipModal) dipModal.classList.remove('open'); });
+
+
+  /* Mode Gelap / Terang + Fullscreen */
+  var themeBtn=document.getElementById('themeToggle');
+  var themeIcon=document.getElementById('themeIcon');
+  var fsBtn=document.getElementById('fsToggle');
+  var moonSvg='<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  var sunSvg='<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+  function applyTheme(dark){
+    document.documentElement.classList.toggle('dark', dark);
+    if(themeIcon) themeIcon.innerHTML = dark ? sunSvg : moonSvg;
+    try{ localStorage.setItem('ojk_theme', dark ? 'dark' : 'light'); }catch(e){}
+  }
+  try{ if(localStorage.getItem('ojk_theme')==='dark') applyTheme(true); }catch(e){}
+  if(themeBtn) themeBtn.addEventListener('click',function(){
+    applyTheme(!document.documentElement.classList.contains('dark'));
+  });
+  if(fsBtn) fsBtn.addEventListener('click',function(){
+    if(!document.fullscreenElement){
+      document.documentElement.requestFullscreen().catch(function(){});
+    }else{
+      document.exitFullscreen().catch(function(){});
+    }
+  });
 
 })();
 </script>
