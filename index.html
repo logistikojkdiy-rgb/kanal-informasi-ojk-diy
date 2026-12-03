@@ -2191,7 +2191,7 @@ html.dark .pw-popup{background:#1A243B !important;color:#F1F5F9 !important;borde
   var presIdx=document.getElementById('presIdx');
   var ppidVid=document.querySelector('#video-ppid video');
   if(presToggle && secs.length){
-    var isAuto=!reduce, presCur=0, presTimer=null;
+    var isAuto=false, presCur=0, presTimer=null;
     function pad2(n){return n<10?'0'+n:''+n;}
     function updateIdx(i){
       presCur=i;
