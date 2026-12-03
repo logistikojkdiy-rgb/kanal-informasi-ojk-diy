@@ -715,9 +715,20 @@ html.dark .pw-popup{background:#1A243B !important;color:#F1F5F9 !important;borde
   .col3d,.mb{height:var(--h)}
   .col3d .v,.mb .mv{opacity:1}
 }
+#openingVideoOverlay{position:fixed;inset:0;z-index:99999;background:#0D111D;display:flex;align-items:center;justify-content:center;transition:opacity .6s ease,visibility .6s ease}
+#openingVideoOverlay.hidden{opacity:0;visibility:hidden;pointer-events:none}
+#openingVideo{width:100vw;height:100vh;object-fit:cover;display:block}
+.opening-skip-btn{position:fixed;bottom:28px;right:28px;z-index:100000;background:#C8102E;color:#fff;border:1px solid #C8102E;padding:12px 24px;font-family:Poppins,sans-serif;font-size:13px;font-weight:600;letter-spacing:.03em;cursor:pointer;border-radius:0;box-shadow:0 8px 24px rgba(200,16,46,.35);transition:background .2s ease,transform .2s ease}
+.opening-skip-btn:hover{background:#A30D24;transform:translateY(-2px)}
 </style>
 </head>
 <body>
+<div id="openingVideoOverlay" aria-label="Video Pembuka Pemaparan OJK DIY">
+  <video id="openingVideo" autoplay muted loop playsinline preload="auto">
+    <source src="Opening%20Screen.mp4" type="video/mp4">
+  </video>
+  <button type="button" id="openingSkipBtn" class="opening-skip-btn">Masuk ke Pemaparan &rarr;</button>
+</div>
 
 <div class="prog" aria-hidden="true"><i id="prog"></i></div>
 
@@ -2397,6 +2408,19 @@ html.dark .pw-popup{background:#1A243B !important;color:#F1F5F9 !important;borde
       pwPop.innerHTML='<strong>Pengaduan Masih Aktif: 8 (5,7%)</strong><br>Menunggu tanggapan konsumen dan penanganan lebih lanjut dari Pelaku Usaha Jasa Keuangan (PUJK).';
       pwPop.classList.add('open');
     });
+  }
+
+  var ov = document.getElementById('openingVideoOverlay');
+  var vid = document.getElementById('openingVideo');
+  var skipBtn = document.getElementById('openingSkipBtn');
+  function closeOpeningVideo() {
+    if (!ov || ov.classList.contains('hidden')) return;
+    ov.classList.add('hidden');
+    if (vid) { try { vid.pause(); } catch(e) {} }
+    setTimeout(function() { ov.style.display = 'none'; }, 650);
+  }
+  if (skipBtn) {
+    skipBtn.addEventListener('click', closeOpeningVideo);
   }
 
 })();
